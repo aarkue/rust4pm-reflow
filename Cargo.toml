@@ -1,0 +1,13 @@
+[package]
+name = "reflow-eval"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+process_mining = { git = "https://github.com/aarkue/rust4pm", rev = "62ab04cb8d87a526249fafa45370efcc30c9ff68", default-features = false }
+serde_json = "1"
+
+[profile.release]
+debug = false

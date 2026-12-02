@@ -1,0 +1,154 @@
+{
+  "corpus_participations": {
+    "fewer_share": 0.5153892559752535,
+    "recorded": 1403999,
+    "reduced": 680393
+  },
+  "logs": [
+    {
+      "log": "01_o2c",
+      "participations": {
+        "recorded": 55360,
+        "reduced": 26572
+      },
+      "seconds_median3": {
+        "import": 0.070452182,
+        "ocdfg_discovery_recorded": 0.00227782,
+        "ocdfg_discovery_reduced": 0.001041084,
+        "ocpn_discovery_recorded": 0.016245931,
+        "ocpn_discovery_reduced": 0.011240142,
+        "reflow": 0.568574888,
+        "reflow_expand": 0.604134131
+      }
+    },
+    {
+      "log": "02_p2p",
+      "participations": {
+        "recorded": 16827,
+        "reduced": 11597
+      },
+      "seconds_median3": {
+        "import": 0.028663876,
+        "ocdfg_discovery_recorded": 0.000714986,
+        "ocdfg_discovery_reduced": 0.000515553,
+        "ocpn_discovery_recorded": 0.007254998,
+        "ocpn_discovery_reduced": 0.005510599,
+        "reflow": 0.006819743,
+        "reflow_expand": 0.019722559
+      }
+    },
+    {
+      "log": "03_hiring",
+      "participations": {
+        "recorded": 34908,
+        "reduced": 25230
+      },
+      "seconds_median3": {
+        "import": 0.038056086,
+        "ocdfg_discovery_recorded": 0.000732004,
+        "ocdfg_discovery_reduced": 0.00055256,
+        "ocpn_discovery_recorded": 0.012589616,
+        "ocpn_discovery_reduced": 0.010633339,
+        "reflow": 2.436371172,
+        "reflow_expand": 9.890967671
+      }
+    },
+    {
+      "log": "04_hospital",
+      "participations": {
+        "recorded": 27605,
+        "reduced": 14642
+      },
+      "seconds_median3": {
+        "import": 0.029717404,
+        "ocdfg_discovery_recorded": 0.000663312,
+        "ocdfg_discovery_reduced": 0.000362673,
+        "ocpn_discovery_recorded": 0.00869488,
+        "ocpn_discovery_reduced": 0.006909985,
+        "reflow": 0.101338692,
+        "reflow_expand": 0.108829906
+      }
+    },
+    {
+      "log": "ocel2-p2p-updated",
+      "participations": {
+        "recorded": 35927,
+        "reduced": 20459
+      },
+      "seconds_median3": {
+        "import": 0.080004681,
+        "ocdfg_discovery_recorded": 0.001725055,
+        "ocdfg_discovery_reduced": 0.000568767,
+        "ocpn_discovery_recorded": 0.023991467,
+        "ocpn_discovery_reduced": 0.017573576,
+        "reflow": 0.022655426,
+        "reflow_expand": 0.048231435
+      }
+    },
+    {
+      "log": "ContainerLogistics",
+      "participations": {
+        "recorded": 74272,
+        "reduced": 51246
+      },
+      "seconds_median3": {
+        "import": 0.064805202,
+        "ocdfg_discovery_recorded": 0.001257046,
+        "ocdfg_discovery_reduced": 0.000833522,
+        "ocpn_discovery_recorded": 0.020637939,
+        "ocpn_discovery_reduced": 0.018704464,
+        "reflow": 0.239049748,
+        "reflow_expand": 0.933784108
+      }
+    },
+    {
+      "log": "socel2_hinge",
+      "participations": {
+        "recorded": 144827,
+        "reduced": 58663
+      },
+      "seconds_median3": {
+        "import": 0.194728216,
+        "ocdfg_discovery_recorded": 0.002903786,
+        "ocdfg_discovery_reduced": 0.001132812,
+        "ocpn_discovery_recorded": 0.071482615,
+        "ocpn_discovery_reduced": 0.035578673,
+        "reflow": 0.050976921,
+        "reflow_expand": 0.066991635
+      }
+    },
+    {
+      "log": "order-management",
+      "participations": {
+        "recorded": 147385,
+        "reduced": 38540
+      },
+      "seconds_median3": {
+        "import": 0.092512145,
+        "ocdfg_discovery_recorded": 0.001846974,
+        "ocdfg_discovery_reduced": 0.000730771,
+        "ocpn_discovery_recorded": 0.041878739,
+        "ocpn_discovery_reduced": 0.018654602,
+        "reflow": 0.30506825,
+        "reflow_expand": 0.309680529
+      }
+    },
+    {
+      "log": "bpic2017-no-W",
+      "participations": {
+        "recorded": 866888,
+        "reduced": 433444
+      },
+      "seconds_median3": {
+        "import": 3.689701247,
+        "ocdfg_discovery_recorded": 0.012465796,
+        "ocdfg_discovery_reduced": 0.004958055,
+        "ocpn_discovery_recorded": 1.816497287,
+        "ocpn_discovery_reduced": 0.785877209,
+        "reflow": 0.645137029,
+        "reflow_expand": 10.152761026
+      }
+    }
+  ],
+  "note": "reflow = reflow() under default options (ordering abstraction, heuristic search) from the imported log, schema discovery included"
+}

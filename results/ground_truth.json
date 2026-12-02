@@ -1,0 +1,461 @@
+{
+  "logs": [
+    {
+      "enforced": 13,
+      "enforced_under_closure": 32,
+      "expansion": {
+        "added_cells": 0,
+        "added_orderings": [],
+        "confirmed": [],
+        "confirmed_under_closure": [],
+        "contradicted": [],
+        "contradicted_under_closure": []
+      },
+      "footprint": "order-management.footprint.json",
+      "footprint_pairs_not_in_log": [],
+      "log": "order-management",
+      "reduction": {
+        "chained": 0,
+        "directly_follows_recorded": 225,
+        "directly_follows_reduced": 24,
+        "drawn": 13,
+        "lost": 0,
+        "orderings_shown_recorded": 36,
+        "orderings_shown_reduced": 36,
+        "pairs": [
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "place order",
+              "pick item"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "items"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "item out of stock",
+              "reorder item"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "items"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "reorder item",
+              "pick item"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "items"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "item out of stock",
+              "pick item"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "items"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "pick item",
+              "create package"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "items"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "place order",
+              "confirm order"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "orders"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "confirm order",
+              "pay order"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "orders"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "confirm order",
+              "payment reminder"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "orders"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "payment reminder",
+              "pay order"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "orders"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "create package",
+              "send package"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "packages"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "send package",
+              "package delivered"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "packages"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "send package",
+              "failed delivery"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "packages"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "failed delivery",
+              "package delivered"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "packages"
+          }
+        ],
+        "reversed_recorded": [],
+        "reversed_recorded_closure": [],
+        "reversed_reduced": [],
+        "reversed_reduced_closure": [],
+        "spliced_directly_follows": []
+      }
+    },
+    {
+      "enforced": 17,
+      "enforced_under_closure": 73,
+      "expansion": {
+        "added_cells": 4,
+        "added_orderings": [
+          [
+            "Book Vehicles",
+            "Collect Goods"
+          ],
+          [
+            "Collect Goods",
+            "Bring to Loading Bay"
+          ],
+          [
+            "Collect Goods",
+            "Depart"
+          ],
+          [
+            "Collect Goods",
+            "Drive to Terminal"
+          ],
+          [
+            "Collect Goods",
+            "Load to Vehicle"
+          ],
+          [
+            "Collect Goods",
+            "Place in Stock"
+          ],
+          [
+            "Collect Goods",
+            "Reschedule Container"
+          ],
+          [
+            "Collect Goods",
+            "Weigh"
+          ],
+          [
+            "Create Transport Document",
+            "Collect Goods"
+          ],
+          [
+            "Order Empty Containers",
+            "Collect Goods"
+          ],
+          [
+            "Pick Up Empty Container",
+            "Collect Goods"
+          ],
+          [
+            "Reschedule Container",
+            "Bring to Loading Bay"
+          ]
+        ],
+        "confirmed": [],
+        "confirmed_under_closure": [
+          [
+            "Collect Goods",
+            "Bring to Loading Bay"
+          ],
+          [
+            "Collect Goods",
+            "Depart"
+          ],
+          [
+            "Collect Goods",
+            "Drive to Terminal"
+          ],
+          [
+            "Collect Goods",
+            "Load to Vehicle"
+          ],
+          [
+            "Collect Goods",
+            "Place in Stock"
+          ],
+          [
+            "Collect Goods",
+            "Weigh"
+          ]
+        ],
+        "contradicted": [],
+        "contradicted_under_closure": []
+      },
+      "footprint": "container-logistics.footprint.json",
+      "footprint_pairs_not_in_log": [],
+      "log": "ContainerLogistics",
+      "reduction": {
+        "chained": 1,
+        "directly_follows_recorded": 45,
+        "directly_follows_reduced": 24,
+        "drawn": 16,
+        "lost": 0,
+        "orderings_shown_recorded": 53,
+        "orderings_shown_reduced": 53,
+        "pairs": [
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Order Empty Containers",
+              "Pick Up Empty Container"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Pick Up Empty Container",
+              "Load Truck"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Load Truck",
+              "Drive to Terminal"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Drive to Terminal",
+              "Weigh"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Weigh",
+              "Place in Stock"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Place in Stock",
+              "Bring to Loading Bay"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Place in Stock",
+              "Load to Vehicle"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Weigh",
+              "Bring to Loading Bay"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Bring to Loading Bay",
+              "Load to Vehicle"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Load to Vehicle",
+              "Depart"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Container"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Register Customer Order",
+              "Create Transport Document"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Customer Order"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Collect Goods",
+              "Load Truck"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Handling Unit"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Create Transport Document",
+              "Book Vehicles"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Transport Document"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Book Vehicles",
+              "Order Empty Containers"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Transport Document"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Create Transport Document",
+              "Order Empty Containers"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Transport Document"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Book Vehicles",
+              "Depart"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Transport Document"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Order Empty Containers",
+              "Depart"
+            ],
+            "recorded": "drawn",
+            "reduced": "chained",
+            "type": "Transport Document"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Load to Vehicle",
+              "Depart"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Vehicle"
+          },
+          {
+            "owner_type_orders": true,
+            "pair": [
+              "Book Vehicles",
+              "Depart"
+            ],
+            "recorded": "drawn",
+            "reduced": "drawn",
+            "type": "Vehicle"
+          }
+        ],
+        "reversed_recorded": [],
+        "reversed_recorded_closure": [],
+        "reversed_reduced": [],
+        "reversed_reduced_closure": [],
+        "spliced_directly_follows": []
+      }
+    }
+  ],
+  "note": "drawn = some type orders the pair and flows at both activities; chained = an ordering fact of the log about the pair is entailed by the flow layer under the linked entailment, not drawn; schema-route delivery is not credited. Expansion orderings: Def. orders on recorded traces plus the '+' participations of the expansion-case flow projection, minus the recorded orderings."
+}

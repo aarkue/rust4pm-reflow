@@ -1,0 +1,4165 @@
+{
+  "logs": [
+    {
+      "activities": 11,
+      "dec": {
+        "cells_flowing": 14,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 14,
+              "typed": 14
+            },
+            "EF-all": {
+              "distinct": 8,
+              "typed": 11
+            },
+            "EF-each": {
+              "distinct": 28,
+              "typed": 28
+            },
+            "EP-all": {
+              "distinct": 10,
+              "typed": 13
+            },
+            "EP-each": {
+              "distinct": 30,
+              "typed": 30
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 96,
+          "search_capped": 0,
+          "stats_facts": 96,
+          "total": 96
+        },
+        "flow_layer": [
+          [
+            "confirm order",
+            "items"
+          ],
+          [
+            "create package",
+            "items"
+          ],
+          [
+            "create package",
+            "products"
+          ],
+          [
+            "failed delivery",
+            "items"
+          ],
+          [
+            "item out of stock",
+            "items"
+          ],
+          [
+            "package delivered",
+            "items"
+          ],
+          [
+            "package delivered",
+            "products"
+          ],
+          [
+            "pay order",
+            "items"
+          ],
+          [
+            "payment reminder",
+            "items"
+          ],
+          [
+            "pick item",
+            "items"
+          ],
+          [
+            "place order",
+            "items"
+          ],
+          [
+            "reorder item",
+            "items"
+          ],
+          [
+            "send package",
+            "items"
+          ],
+          [
+            "send package",
+            "products"
+          ]
+        ],
+        "implied": 23,
+        "involved": 3,
+        "lens_seconds": 1.855264743,
+        "limit_reached": false,
+        "ocdfg_arcs": 65,
+        "ocpn_arcs": 55,
+        "ocpn_arcs_unsimplified": 82,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 2.301179699,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 19,
+        "divergence": {
+          "customers": [
+            2,
+            2
+          ],
+          "employees": [
+            8,
+            8
+          ],
+          "items": [
+            0,
+            11
+          ],
+          "orders": [
+            0,
+            4
+          ],
+          "packages": [
+            0,
+            4
+          ],
+          "products": [
+            11,
+            11
+          ]
+        },
+        "dropped": [
+          "customers",
+          "employees",
+          "products"
+        ],
+        "ocdfg_arcs": 66,
+        "ocpn_arcs": 57,
+        "ocpn_arcs_unsimplified": 66,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "shown": 36,
+          "total": 36
+        }
+      },
+      "file": "order-management.xml",
+      "imf": {
+        "cells_flowing": 26,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "never": {
+              "distinct": 7,
+              "typed": 7
+            },
+            "order": {
+              "distinct": 35,
+              "typed": 39
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 47,
+          "search_capped": 0,
+          "stats_facts": 47,
+          "total": 47
+        },
+        "flow_layer": [
+          [
+            "confirm order",
+            "customers"
+          ],
+          [
+            "confirm order",
+            "employees"
+          ],
+          [
+            "confirm order",
+            "orders"
+          ],
+          [
+            "create package",
+            "employees"
+          ],
+          [
+            "create package",
+            "items"
+          ],
+          [
+            "create package",
+            "packages"
+          ],
+          [
+            "failed delivery",
+            "employees"
+          ],
+          [
+            "failed delivery",
+            "items"
+          ],
+          [
+            "failed delivery",
+            "packages"
+          ],
+          [
+            "item out of stock",
+            "employees"
+          ],
+          [
+            "item out of stock",
+            "items"
+          ],
+          [
+            "package delivered",
+            "employees"
+          ],
+          [
+            "package delivered",
+            "packages"
+          ],
+          [
+            "pay order",
+            "items"
+          ],
+          [
+            "pay order",
+            "orders"
+          ],
+          [
+            "payment reminder",
+            "items"
+          ],
+          [
+            "payment reminder",
+            "orders"
+          ],
+          [
+            "pick item",
+            "employees"
+          ],
+          [
+            "pick item",
+            "items"
+          ],
+          [
+            "place order",
+            "customers"
+          ],
+          [
+            "place order",
+            "items"
+          ],
+          [
+            "place order",
+            "orders"
+          ],
+          [
+            "reorder item",
+            "employees"
+          ],
+          [
+            "reorder item",
+            "items"
+          ],
+          [
+            "send package",
+            "employees"
+          ],
+          [
+            "send package",
+            "packages"
+          ]
+        ],
+        "implied": 14,
+        "involved": 0,
+        "lens_seconds": 0.099659808,
+        "limit_reached": false,
+        "ocdfg_arcs": 79,
+        "ocpn_arcs": 107,
+        "ocpn_arcs_unsimplified": 142,
+        "orderings": {
+          "chained": 8,
+          "drawn": 28,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.283589198,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "customers": "↺(→(place order, confirm order), tau)",
+        "employees": "×(↺(confirm order, tau), ∧(×(∧(↺(pick item, tau), ↺(→(↺(item out of stock, tau), create package), tau), ↺(reorder item, tau)), ↺(↺(package delivered, tau), failed delivery)), ↺(send package, tau)))",
+        "items": "→(place order, ∧(confirm order, →(×(tau, →(item out of stock, reorder item)), ∧(create package, package delivered, send package, →(pick item, ×(tau, failed delivery)), →(×(tau, payment reminder), pay order)))))",
+        "orders": "→(place order, confirm order, ×(tau, payment reminder), pay order)",
+        "packages": "→(create package, send package, ×(tau, failed delivery), package delivered)",
+        "products": "∧(↺(place order, tau), ↺(package delivered, tau), ↺(→(confirm order, ∧(create package, ×(tau, failed delivery))), tau), ↺(→(×(tau, reorder item), send package), tau), ↺(→(pick item, ×(tau, payment reminder)), tau), ↺(→(×(tau, item out of stock), pay order), tau))"
+      },
+      "log": "Order Mgmt.",
+      "ord": {
+        "cells_flowing": 14,
+        "exact": {
+          "arcs_flow": 24,
+          "entailed": 48,
+          "facts": 48,
+          "heuristic_arcs_flow": 24,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 2.258832554,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 36,
+              "typed": 48
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 48,
+          "search_capped": 0,
+          "stats_facts": 48,
+          "total": 48
+        },
+        "flow_layer": [
+          [
+            "confirm order",
+            "orders"
+          ],
+          [
+            "create package",
+            "items"
+          ],
+          [
+            "create package",
+            "packages"
+          ],
+          [
+            "failed delivery",
+            "packages"
+          ],
+          [
+            "item out of stock",
+            "items"
+          ],
+          [
+            "package delivered",
+            "packages"
+          ],
+          [
+            "pay order",
+            "orders"
+          ],
+          [
+            "payment reminder",
+            "items"
+          ],
+          [
+            "payment reminder",
+            "orders"
+          ],
+          [
+            "pick item",
+            "items"
+          ],
+          [
+            "place order",
+            "items"
+          ],
+          [
+            "place order",
+            "orders"
+          ],
+          [
+            "reorder item",
+            "items"
+          ],
+          [
+            "send package",
+            "packages"
+          ]
+        ],
+        "implied": 23,
+        "involved": 3,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 24,
+        "ocpn_arcs": 40,
+        "ocpn_arcs_unsimplified": 50,
+        "orderings": {
+          "chained": 12,
+          "drawn": 24,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 2.094107678,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 40,
+        "ocdfg_arcs": 225,
+        "ocpn_arcs": 163,
+        "ocpn_arcs_unsimplified": 238,
+        "ordering_facts": 48,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        }
+      }
+    },
+    {
+      "activities": 14,
+      "dec": {
+        "cells_flowing": 23,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-any": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-each": {
+              "distinct": 43,
+              "typed": 48
+            },
+            "EP-any": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EP-each": {
+              "distinct": 51,
+              "typed": 55
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 106,
+          "search_capped": 0,
+          "stats_facts": 106,
+          "total": 106
+        },
+        "flow_layer": [
+          [
+            "Book Vehicles",
+            "Transport Document"
+          ],
+          [
+            "Book Vehicles",
+            "Vehicle"
+          ],
+          [
+            "Bring to Loading Bay",
+            "Container"
+          ],
+          [
+            "Collect Goods",
+            "Handling Unit"
+          ],
+          [
+            "Create Transport Document",
+            "Customer Order"
+          ],
+          [
+            "Create Transport Document",
+            "Transport Document"
+          ],
+          [
+            "Depart",
+            "Container"
+          ],
+          [
+            "Depart",
+            "Transport Document"
+          ],
+          [
+            "Depart",
+            "Vehicle"
+          ],
+          [
+            "Drive to Terminal",
+            "Container"
+          ],
+          [
+            "Load Truck",
+            "Container"
+          ],
+          [
+            "Load Truck",
+            "Handling Unit"
+          ],
+          [
+            "Load to Vehicle",
+            "Container"
+          ],
+          [
+            "Load to Vehicle",
+            "Vehicle"
+          ],
+          [
+            "Order Empty Containers",
+            "Container"
+          ],
+          [
+            "Order Empty Containers",
+            "Transport Document"
+          ],
+          [
+            "Pick Up Empty Container",
+            "Container"
+          ],
+          [
+            "Place in Stock",
+            "Container"
+          ],
+          [
+            "Register Customer Order",
+            "Customer Order"
+          ],
+          [
+            "Reschedule Container",
+            "Container"
+          ],
+          [
+            "Reschedule Container",
+            "Transport Document"
+          ],
+          [
+            "Reschedule Container",
+            "Vehicle"
+          ],
+          [
+            "Weigh",
+            "Container"
+          ]
+        ],
+        "implied": 2,
+        "involved": 4,
+        "lens_seconds": 0.858942134,
+        "limit_reached": false,
+        "ocdfg_arcs": 31,
+        "ocpn_arcs": 64,
+        "ocpn_arcs_unsimplified": 86,
+        "orderings": {
+          "chained": 0,
+          "drawn": 53,
+          "total": 53
+        },
+        "repaired": 0,
+        "runtime_seconds": 1.258676668,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 19,
+        "divergence": {
+          "Container": [
+            1,
+            10
+          ],
+          "Customer Order": [
+            0,
+            2
+          ],
+          "Forklift": [
+            4,
+            4
+          ],
+          "Handling Unit": [
+            0,
+            2
+          ],
+          "Transport Document": [
+            2,
+            5
+          ],
+          "Truck": [
+            2,
+            2
+          ],
+          "Vehicle": [
+            3,
+            4
+          ]
+        },
+        "dropped": [
+          "Forklift",
+          "Truck",
+          "Vehicle"
+        ],
+        "ocdfg_arcs": 22,
+        "ocpn_arcs": 47,
+        "ocpn_arcs_unsimplified": 54,
+        "orderings": {
+          "chained": 0,
+          "drawn": 53,
+          "shown": 53,
+          "total": 53
+        }
+      },
+      "file": "ContainerLogistics.xml",
+      "imf": {
+        "cells_flowing": 26,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 6,
+              "typed": 6
+            },
+            "order": {
+              "distinct": 54,
+              "typed": 60
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 66,
+          "search_capped": 0,
+          "stats_facts": 66,
+          "total": 66
+        },
+        "flow_layer": [
+          [
+            "Book Vehicles",
+            "Transport Document"
+          ],
+          [
+            "Book Vehicles",
+            "Vehicle"
+          ],
+          [
+            "Bring to Loading Bay",
+            "Container"
+          ],
+          [
+            "Bring to Loading Bay",
+            "Forklift"
+          ],
+          [
+            "Collect Goods",
+            "Handling Unit"
+          ],
+          [
+            "Create Transport Document",
+            "Customer Order"
+          ],
+          [
+            "Create Transport Document",
+            "Transport Document"
+          ],
+          [
+            "Depart",
+            "Vehicle"
+          ],
+          [
+            "Drive to Terminal",
+            "Container"
+          ],
+          [
+            "Drive to Terminal",
+            "Truck"
+          ],
+          [
+            "Load Truck",
+            "Container"
+          ],
+          [
+            "Load Truck",
+            "Handling Unit"
+          ],
+          [
+            "Load Truck",
+            "Truck"
+          ],
+          [
+            "Load to Vehicle",
+            "Container"
+          ],
+          [
+            "Load to Vehicle",
+            "Forklift"
+          ],
+          [
+            "Load to Vehicle",
+            "Vehicle"
+          ],
+          [
+            "Order Empty Containers",
+            "Container"
+          ],
+          [
+            "Order Empty Containers",
+            "Transport Document"
+          ],
+          [
+            "Pick Up Empty Container",
+            "Container"
+          ],
+          [
+            "Place in Stock",
+            "Container"
+          ],
+          [
+            "Place in Stock",
+            "Forklift"
+          ],
+          [
+            "Register Customer Order",
+            "Customer Order"
+          ],
+          [
+            "Reschedule Container",
+            "Container"
+          ],
+          [
+            "Reschedule Container",
+            "Vehicle"
+          ],
+          [
+            "Weigh",
+            "Container"
+          ],
+          [
+            "Weigh",
+            "Forklift"
+          ]
+        ],
+        "implied": 3,
+        "involved": 0,
+        "lens_seconds": 0.04330109,
+        "limit_reached": false,
+        "ocdfg_arcs": 42,
+        "ocpn_arcs": 83,
+        "ocpn_arcs_unsimplified": 118,
+        "orderings": {
+          "chained": 10,
+          "drawn": 43,
+          "total": 53
+        },
+        "repaired": 0,
+        "runtime_seconds": 1.842417303,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Container": "→(Order Empty Containers, Pick Up Empty Container, ↺(Load Truck, tau), Drive to Terminal, Weigh, Place in Stock, Bring to Loading Bay, ×(tau, Reschedule Container), Load to Vehicle, Depart)",
+        "Customer Order": "→(Register Customer Order, Create Transport Document)",
+        "Forklift": "↺(→(↺(→(Weigh, Place in Stock), tau), ∧(↺(Bring to Loading Bay, tau), ↺(Load to Vehicle, tau))), tau)",
+        "Handling Unit": "→(Collect Goods, Load Truck)",
+        "Transport Document": "→(Create Transport Document, Book Vehicles, Order Empty Containers, ∧(Depart, ×(tau, Reschedule Container)))",
+        "Truck": "↺(→(Load Truck, ×(tau, Drive to Terminal)), tau)",
+        "Vehicle": "→(∧(↺(Book Vehicles, tau), →(×(tau, Reschedule Container), ↺(Load to Vehicle, tau))), Depart)"
+      },
+      "log": "Container Log.",
+      "ord": {
+        "cells_flowing": 20,
+        "exact": {
+          "arcs_flow": 24,
+          "entailed": 59,
+          "facts": 59,
+          "heuristic_arcs_flow": 24,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 1.027774088,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 53,
+              "typed": 59
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 59,
+          "search_capped": 0,
+          "stats_facts": 59,
+          "total": 59
+        },
+        "flow_layer": [
+          [
+            "Book Vehicles",
+            "Transport Document"
+          ],
+          [
+            "Book Vehicles",
+            "Vehicle"
+          ],
+          [
+            "Bring to Loading Bay",
+            "Container"
+          ],
+          [
+            "Collect Goods",
+            "Handling Unit"
+          ],
+          [
+            "Create Transport Document",
+            "Customer Order"
+          ],
+          [
+            "Create Transport Document",
+            "Transport Document"
+          ],
+          [
+            "Depart",
+            "Vehicle"
+          ],
+          [
+            "Drive to Terminal",
+            "Container"
+          ],
+          [
+            "Load Truck",
+            "Container"
+          ],
+          [
+            "Load Truck",
+            "Handling Unit"
+          ],
+          [
+            "Load to Vehicle",
+            "Container"
+          ],
+          [
+            "Load to Vehicle",
+            "Vehicle"
+          ],
+          [
+            "Order Empty Containers",
+            "Container"
+          ],
+          [
+            "Order Empty Containers",
+            "Transport Document"
+          ],
+          [
+            "Pick Up Empty Container",
+            "Container"
+          ],
+          [
+            "Place in Stock",
+            "Container"
+          ],
+          [
+            "Register Customer Order",
+            "Customer Order"
+          ],
+          [
+            "Reschedule Container",
+            "Container"
+          ],
+          [
+            "Reschedule Container",
+            "Vehicle"
+          ],
+          [
+            "Weigh",
+            "Container"
+          ]
+        ],
+        "implied": 5,
+        "involved": 4,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 24,
+        "ocpn_arcs": 53,
+        "ocpn_arcs_unsimplified": 72,
+        "orderings": {
+          "chained": 10,
+          "drawn": 43,
+          "total": 53
+        },
+        "repaired": 0,
+        "runtime_seconds": 2.259073197,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 29,
+        "ocdfg_arcs": 49,
+        "ocpn_arcs": 94,
+        "ocpn_arcs_unsimplified": 132,
+        "ordering_facts": 59,
+        "orderings": {
+          "chained": 0,
+          "drawn": 53,
+          "total": 53
+        }
+      }
+    },
+    {
+      "activities": 10,
+      "dec": {
+        "cells_flowing": 17,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-all": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-each": {
+              "distinct": 16,
+              "typed": 21
+            },
+            "EP-all": {
+              "distinct": 2,
+              "typed": 2
+            },
+            "EP-each": {
+              "distinct": 15,
+              "typed": 20
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 45,
+          "search_capped": 0,
+          "stats_facts": 45,
+          "total": 45
+        },
+        "flow_layer": [
+          [
+            "Approve Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Approve Purchase Requisition",
+            "material"
+          ],
+          [
+            "Approve Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Goods Receipt",
+            "goods receipt"
+          ],
+          [
+            "Create Goods Receipt",
+            "purchase_order"
+          ],
+          [
+            "Create Invoice Receipt",
+            "goods receipt"
+          ],
+          [
+            "Create Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Create Purchase Order",
+            "quotation"
+          ],
+          [
+            "Create Purchase Requisition",
+            "material"
+          ],
+          [
+            "Create Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "quotation"
+          ],
+          [
+            "Delegate Purchase Requisition Approval",
+            "material"
+          ],
+          [
+            "Delegate Purchase Requisition Approval",
+            "purchase_requisition"
+          ],
+          [
+            "Execute Payment",
+            "goods receipt"
+          ],
+          [
+            "Execute Payment",
+            "purchase_order"
+          ],
+          [
+            "Perform Two-Way Match",
+            "goods receipt"
+          ]
+        ],
+        "implied": 5,
+        "involved": 0,
+        "lens_seconds": 0.596529575,
+        "limit_reached": false,
+        "ocdfg_arcs": 24,
+        "ocpn_arcs": 42,
+        "ocpn_arcs_unsimplified": 54,
+        "orderings": {
+          "chained": 1,
+          "drawn": 14,
+          "total": 15
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.266072994,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 16,
+        "divergence": {
+          "goods receipt": [
+            1,
+            4
+          ],
+          "invoice receipt": [
+            2,
+            3
+          ],
+          "material": [
+            0,
+            3
+          ],
+          "payment": [
+            0,
+            1
+          ],
+          "purchase_order": [
+            1,
+            4
+          ],
+          "purchase_requisition": [
+            0,
+            4
+          ],
+          "quotation": [
+            2,
+            3
+          ]
+        },
+        "dropped": [
+          "invoice receipt",
+          "quotation"
+        ],
+        "ocdfg_arcs": 23,
+        "ocpn_arcs": 40,
+        "ocpn_arcs_unsimplified": 48,
+        "orderings": {
+          "chained": 0,
+          "drawn": 13,
+          "shown": 13,
+          "total": 15
+        }
+      },
+      "file": "ocel2-p2p-updated.xml",
+      "imf": {
+        "cells_flowing": 19,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "never": {
+              "distinct": 1,
+              "typed": 2
+            },
+            "order": {
+              "distinct": 15,
+              "typed": 21
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 24,
+          "search_capped": 0,
+          "stats_facts": 24,
+          "total": 24
+        },
+        "flow_layer": [
+          [
+            "Approve Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Approve Purchase Order",
+            "quotation"
+          ],
+          [
+            "Approve Purchase Requisition",
+            "material"
+          ],
+          [
+            "Approve Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Goods Receipt",
+            "goods receipt"
+          ],
+          [
+            "Create Goods Receipt",
+            "purchase_order"
+          ],
+          [
+            "Create Invoice Receipt",
+            "goods receipt"
+          ],
+          [
+            "Create Invoice Receipt",
+            "invoice receipt"
+          ],
+          [
+            "Create Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Create Purchase Order",
+            "quotation"
+          ],
+          [
+            "Create Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "quotation"
+          ],
+          [
+            "Delegate Purchase Requisition Approval",
+            "material"
+          ],
+          [
+            "Delegate Purchase Requisition Approval",
+            "purchase_requisition"
+          ],
+          [
+            "Execute Payment",
+            "invoice receipt"
+          ],
+          [
+            "Execute Payment",
+            "purchase_order"
+          ],
+          [
+            "Perform Two-Way Match",
+            "goods receipt"
+          ],
+          [
+            "Perform Two-Way Match",
+            "invoice receipt"
+          ]
+        ],
+        "implied": 3,
+        "involved": 0,
+        "lens_seconds": 0.021598061,
+        "limit_reached": false,
+        "ocdfg_arcs": 27,
+        "ocpn_arcs": 44,
+        "ocpn_arcs_unsimplified": 62,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        },
+        "repaired": 4,
+        "runtime_seconds": 0.173810512,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "goods receipt": "→(∧(Create Invoice Receipt, Perform Two-Way Match, Create Goods Receipt), Execute Payment)",
+        "invoice receipt": "→(↺(→(Create Invoice Receipt, Perform Two-Way Match), tau), Execute Payment)",
+        "material": "→(Create Purchase Requisition, ×(Approve Purchase Requisition, Delegate Purchase Requisition Approval))",
+        "payment": "Execute Payment",
+        "purchase_order": "→(Create Purchase Order, Approve Purchase Order, ↺(Create Goods Receipt, tau), Execute Payment)",
+        "purchase_requisition": "→(×(tau, →(Create Purchase Requisition, ×(Approve Purchase Requisition, Delegate Purchase Requisition Approval))), Create Request for Quotation)",
+        "quotation": "→(Create Request for Quotation, Create Purchase Order, Approve Purchase Order)"
+      },
+      "log": "Procure-to-Pay",
+      "ord": {
+        "cells_flowing": 13,
+        "exact": {
+          "arcs_flow": 15,
+          "entailed": 19,
+          "facts": 19,
+          "heuristic_arcs_flow": 15,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 0.081100795,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 15,
+              "typed": 19
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 19,
+          "search_capped": 0,
+          "stats_facts": 19,
+          "total": 19
+        },
+        "flow_layer": [
+          [
+            "Approve Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Approve Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Goods Receipt",
+            "purchase_order"
+          ],
+          [
+            "Create Invoice Receipt",
+            "goods receipt"
+          ],
+          [
+            "Create Purchase Order",
+            "purchase_order"
+          ],
+          [
+            "Create Purchase Order",
+            "quotation"
+          ],
+          [
+            "Create Purchase Requisition",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "purchase_requisition"
+          ],
+          [
+            "Create Request for Quotation",
+            "quotation"
+          ],
+          [
+            "Delegate Purchase Requisition Approval",
+            "purchase_requisition"
+          ],
+          [
+            "Execute Payment",
+            "goods receipt"
+          ],
+          [
+            "Execute Payment",
+            "purchase_order"
+          ],
+          [
+            "Perform Two-Way Match",
+            "goods receipt"
+          ]
+        ],
+        "implied": 8,
+        "involved": 1,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 15,
+        "ocpn_arcs": 30,
+        "ocpn_arcs_unsimplified": 40,
+        "orderings": {
+          "chained": 1,
+          "drawn": 14,
+          "total": 15
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.060126274,
+        "seed": "Some(Greedy)"
+      },
+      "rec": {
+        "cells_flowing": 22,
+        "ocdfg_arcs": 34,
+        "ocpn_arcs": 54,
+        "ocpn_arcs_unsimplified": 66,
+        "ordering_facts": 19,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        }
+      }
+    },
+    {
+      "activities": 11,
+      "dec": {
+        "cells_flowing": 15,
+        "facts": {
+          "by_kind": {
+            "EF-each": {
+              "distinct": 11,
+              "typed": 11
+            },
+            "EP-each": {
+              "distinct": 15,
+              "typed": 15
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 26,
+          "search_capped": 0,
+          "stats_facts": 26,
+          "total": 26
+        },
+        "flow_layer": [
+          [
+            "AssembleHinge",
+            "FemalePart"
+          ],
+          [
+            "AssembleHinge",
+            "Hinge"
+          ],
+          [
+            "AssembleHinge",
+            "MalePart"
+          ],
+          [
+            "CheckFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CheckMalePart",
+            "MalePart"
+          ],
+          [
+            "CoatPart",
+            "FormedPart"
+          ],
+          [
+            "CuttFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CuttFemalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttMalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttMalePart",
+            "MalePart"
+          ],
+          [
+            "FormSteelSheet",
+            "FormedPart"
+          ],
+          [
+            "FormSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "HeatSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "PackHinges",
+            "Hinge"
+          ],
+          [
+            "SplitSteelSheet",
+            "SteelSheet"
+          ]
+        ],
+        "implied": 12,
+        "involved": 13,
+        "lens_seconds": 2.380416789,
+        "limit_reached": false,
+        "ocdfg_arcs": 10,
+        "ocpn_arcs": 30,
+        "ocpn_arcs_unsimplified": 44,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.431878892,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 19,
+        "divergence": {
+          "Facility": [
+            0,
+            1
+          ],
+          "FemalePart": [
+            0,
+            3
+          ],
+          "FormedPart": [
+            0,
+            4
+          ],
+          "Hinge": [
+            0,
+            2
+          ],
+          "HingePack": [
+            0,
+            1
+          ],
+          "Machine": [
+            8,
+            8
+          ],
+          "MalePart": [
+            0,
+            3
+          ],
+          "SteelCoil": [
+            1,
+            1
+          ],
+          "SteelPin": [
+            0,
+            1
+          ],
+          "SteelSheet": [
+            0,
+            3
+          ],
+          "Worker": [
+            2,
+            3
+          ],
+          "Workstation": [
+            10,
+            10
+          ]
+        },
+        "dropped": [
+          "Machine",
+          "Worker",
+          "Workstation"
+        ],
+        "ocdfg_arcs": 12,
+        "ocpn_arcs": 42,
+        "ocpn_arcs_unsimplified": 50,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "shown": 15,
+          "total": 15
+        }
+      },
+      "file": "socel2_hinge.xml",
+      "imf": {
+        "cells_flowing": 36,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 8,
+              "typed": 9
+            },
+            "never": {
+              "distinct": 40,
+              "typed": 60
+            },
+            "order": {
+              "distinct": 17,
+              "typed": 17
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 86,
+          "search_capped": 0,
+          "stats_facts": 86,
+          "total": 86
+        },
+        "flow_layer": [
+          [
+            "AssembleHinge",
+            "FemalePart"
+          ],
+          [
+            "AssembleHinge",
+            "Hinge"
+          ],
+          [
+            "AssembleHinge",
+            "Machine"
+          ],
+          [
+            "AssembleHinge",
+            "MalePart"
+          ],
+          [
+            "AssembleHinge",
+            "Workstation"
+          ],
+          [
+            "CheckFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CheckFemalePart",
+            "Worker"
+          ],
+          [
+            "CheckFemalePart",
+            "Workstation"
+          ],
+          [
+            "CheckMalePart",
+            "MalePart"
+          ],
+          [
+            "CheckMalePart",
+            "Worker"
+          ],
+          [
+            "CheckMalePart",
+            "Workstation"
+          ],
+          [
+            "CoatPart",
+            "FormedPart"
+          ],
+          [
+            "CoatPart",
+            "Machine"
+          ],
+          [
+            "CoatPart",
+            "Workstation"
+          ],
+          [
+            "CuttFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CuttFemalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttFemalePart",
+            "Machine"
+          ],
+          [
+            "CuttFemalePart",
+            "Workstation"
+          ],
+          [
+            "CuttMalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttMalePart",
+            "Machine"
+          ],
+          [
+            "CuttMalePart",
+            "MalePart"
+          ],
+          [
+            "CuttMalePart",
+            "Workstation"
+          ],
+          [
+            "FormSteelSheet",
+            "FormedPart"
+          ],
+          [
+            "FormSteelSheet",
+            "Machine"
+          ],
+          [
+            "FormSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "FormSteelSheet",
+            "Workstation"
+          ],
+          [
+            "HeatSteelSheet",
+            "Machine"
+          ],
+          [
+            "HeatSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "HeatSteelSheet",
+            "Workstation"
+          ],
+          [
+            "MoveParts",
+            "Worker"
+          ],
+          [
+            "PackHinges",
+            "Hinge"
+          ],
+          [
+            "PackHinges",
+            "Machine"
+          ],
+          [
+            "PackHinges",
+            "Workstation"
+          ],
+          [
+            "SplitSteelSheet",
+            "Machine"
+          ],
+          [
+            "SplitSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "SplitSteelSheet",
+            "Workstation"
+          ]
+        ],
+        "implied": 3,
+        "involved": 1,
+        "lens_seconds": 0.186460197,
+        "limit_reached": false,
+        "ocdfg_arcs": 60,
+        "ocpn_arcs": 154,
+        "ocpn_arcs_unsimplified": 182,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.367375241,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Facility": "↺(MoveParts, tau)",
+        "FemalePart": "→(CuttFemalePart, CheckFemalePart, AssembleHinge)",
+        "FormedPart": "→(FormSteelSheet, CoatPart, ×(CuttFemalePart, CuttMalePart))",
+        "Hinge": "→(AssembleHinge, PackHinges)",
+        "HingePack": "PackHinges",
+        "Machine": "×(↺(AssembleHinge, tau), ↺(CoatPart, tau), ↺(CuttFemalePart, CuttMalePart), ↺(FormSteelSheet, tau), ↺(HeatSteelSheet, tau), ↺(PackHinges, tau), ↺(SplitSteelSheet, tau))",
+        "MalePart": "→(CuttMalePart, CheckMalePart, AssembleHinge)",
+        "SteelCoil": "↺(SplitSteelSheet, tau)",
+        "SteelPin": "AssembleHinge",
+        "SteelSheet": "→(SplitSteelSheet, HeatSteelSheet, FormSteelSheet)",
+        "Worker": "→(MoveParts, ↺(CheckFemalePart, CheckMalePart))",
+        "Workstation": "×(↺(↺(AssembleHinge, tau), PackHinges), ↺(↺(→(CuttFemalePart, ∧(×(tau, CheckFemalePart), ×(tau, CheckMalePart), CuttMalePart)), tau), tau), ↺(↺(→(SplitSteelSheet, ∧(×(tau, CoatPart), ×(tau, FormSteelSheet), HeatSteelSheet)), tau), tau))"
+      },
+      "log": "Hinge",
+      "ord": {
+        "cells_flowing": 15,
+        "exact": {
+          "arcs_flow": 10,
+          "entailed": 15,
+          "facts": 15,
+          "heuristic_arcs_flow": 10,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 0.424156725,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 15,
+              "typed": 15
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 15,
+          "search_capped": 0,
+          "stats_facts": 15,
+          "total": 15
+        },
+        "flow_layer": [
+          [
+            "AssembleHinge",
+            "FemalePart"
+          ],
+          [
+            "AssembleHinge",
+            "Hinge"
+          ],
+          [
+            "AssembleHinge",
+            "MalePart"
+          ],
+          [
+            "CheckFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CheckMalePart",
+            "MalePart"
+          ],
+          [
+            "CoatPart",
+            "FormedPart"
+          ],
+          [
+            "CuttFemalePart",
+            "FemalePart"
+          ],
+          [
+            "CuttFemalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttMalePart",
+            "FormedPart"
+          ],
+          [
+            "CuttMalePart",
+            "MalePart"
+          ],
+          [
+            "FormSteelSheet",
+            "FormedPart"
+          ],
+          [
+            "FormSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "HeatSteelSheet",
+            "SteelSheet"
+          ],
+          [
+            "PackHinges",
+            "Hinge"
+          ],
+          [
+            "SplitSteelSheet",
+            "SteelSheet"
+          ]
+        ],
+        "implied": 12,
+        "involved": 13,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 10,
+        "ocpn_arcs": 30,
+        "ocpn_arcs_unsimplified": 44,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.245515636,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 40,
+        "ocdfg_arcs": 62,
+        "ocpn_arcs": 166,
+        "ocpn_arcs_unsimplified": 194,
+        "ordering_facts": 15,
+        "orderings": {
+          "chained": 0,
+          "drawn": 15,
+          "total": 15
+        }
+      }
+    },
+    {
+      "activities": 22,
+      "dec": {
+        "cells_flowing": 31,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 2,
+              "typed": 2
+            },
+            "EF-all": {
+              "distinct": 3,
+              "typed": 3
+            },
+            "EF-each": {
+              "distinct": 57,
+              "typed": 62
+            },
+            "EP-all": {
+              "distinct": 3,
+              "typed": 3
+            },
+            "EP-each": {
+              "distinct": 91,
+              "typed": 103
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 173,
+          "search_capped": 0,
+          "stats_facts": 173,
+          "total": 173
+        },
+        "flow_layer": [
+          [
+            "Apply Discount",
+            "Order"
+          ],
+          [
+            "Apply Payment",
+            "Invoice"
+          ],
+          [
+            "Approve Order",
+            "Customer"
+          ],
+          [
+            "Approve Order",
+            "Order"
+          ],
+          [
+            "Approve Return",
+            "Return"
+          ],
+          [
+            "Generate Invoice",
+            "Invoice"
+          ],
+          [
+            "Generate Invoice",
+            "Order"
+          ],
+          [
+            "Generate Pick List",
+            "Order"
+          ],
+          [
+            "Generate Pick List",
+            "Product"
+          ],
+          [
+            "Generate Shipping Label",
+            "Order"
+          ],
+          [
+            "Handle Payment Discrepancy",
+            "Invoice"
+          ],
+          [
+            "Issue Credit Note",
+            "Return"
+          ],
+          [
+            "Issue Payment Reminder",
+            "Invoice"
+          ],
+          [
+            "Pack Items",
+            "Order"
+          ],
+          [
+            "Perform Credit Check",
+            "Customer"
+          ],
+          [
+            "Perform Credit Check",
+            "Order"
+          ],
+          [
+            "Pick Items",
+            "Product"
+          ],
+          [
+            "Process Return Request",
+            "Customer"
+          ],
+          [
+            "Process Return Request",
+            "Order"
+          ],
+          [
+            "Process Return Request",
+            "Return"
+          ],
+          [
+            "Receive Customer Order",
+            "Customer"
+          ],
+          [
+            "Receive Customer Order",
+            "Order"
+          ],
+          [
+            "Receive Payment",
+            "Invoice"
+          ],
+          [
+            "Reject Order",
+            "Customer"
+          ],
+          [
+            "Reject Order",
+            "Order"
+          ],
+          [
+            "Schedule Order Fulfillment",
+            "Order"
+          ],
+          [
+            "Send Invoice to Customer",
+            "Customer"
+          ],
+          [
+            "Send Invoice to Customer",
+            "Invoice"
+          ],
+          [
+            "Ship Order",
+            "Order"
+          ],
+          [
+            "Update Inventory",
+            "Product"
+          ],
+          [
+            "Validate Customer Order",
+            "Order"
+          ]
+        ],
+        "implied": 8,
+        "involved": 0,
+        "lens_seconds": 0.994059924,
+        "limit_reached": false,
+        "ocdfg_arcs": 34,
+        "ocpn_arcs": 72,
+        "ocpn_arcs_unsimplified": 88,
+        "orderings": {
+          "chained": 0,
+          "drawn": 84,
+          "total": 84
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.424082957,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 31,
+        "divergence": {
+          "CreditNote": [
+            0,
+            1
+          ],
+          "Customer": [
+            8,
+            8
+          ],
+          "Dispute": [
+            0,
+            1
+          ],
+          "Invoice": [
+            0,
+            6
+          ],
+          "Order": [
+            0,
+            13
+          ],
+          "Payment": [
+            0,
+            2
+          ],
+          "Product": [
+            1,
+            3
+          ],
+          "Return": [
+            0,
+            3
+          ],
+          "Shipment": [
+            0,
+            2
+          ]
+        },
+        "dropped": [
+          "Customer"
+        ],
+        "ocdfg_arcs": 27,
+        "ocpn_arcs": 68,
+        "ocpn_arcs_unsimplified": 72,
+        "orderings": {
+          "chained": 0,
+          "drawn": 84,
+          "shown": 84,
+          "total": 84
+        }
+      },
+      "file": "01_o2c.xml",
+      "imf": {
+        "cells_flowing": 33,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 26,
+              "typed": 26
+            },
+            "never": {
+              "distinct": 12,
+              "typed": 12
+            },
+            "order": {
+              "distinct": 84,
+              "typed": 86
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 124,
+          "search_capped": 0,
+          "stats_facts": 124,
+          "total": 124
+        },
+        "flow_layer": [
+          [
+            "Apply Discount",
+            "Order"
+          ],
+          [
+            "Apply Payment",
+            "Invoice"
+          ],
+          [
+            "Approve Order",
+            "Customer"
+          ],
+          [
+            "Approve Order",
+            "Order"
+          ],
+          [
+            "Approve Return",
+            "Return"
+          ],
+          [
+            "Generate Invoice",
+            "Invoice"
+          ],
+          [
+            "Generate Invoice",
+            "Order"
+          ],
+          [
+            "Generate Pick List",
+            "Order"
+          ],
+          [
+            "Generate Pick List",
+            "Product"
+          ],
+          [
+            "Generate Shipping Label",
+            "Order"
+          ],
+          [
+            "Handle Payment Discrepancy",
+            "Customer"
+          ],
+          [
+            "Handle Payment Discrepancy",
+            "Invoice"
+          ],
+          [
+            "Issue Credit Note",
+            "Return"
+          ],
+          [
+            "Issue Payment Reminder",
+            "Customer"
+          ],
+          [
+            "Issue Payment Reminder",
+            "Invoice"
+          ],
+          [
+            "Pack Items",
+            "Order"
+          ],
+          [
+            "Perform Credit Check",
+            "Customer"
+          ],
+          [
+            "Perform Credit Check",
+            "Order"
+          ],
+          [
+            "Pick Items",
+            "Product"
+          ],
+          [
+            "Process Return Request",
+            "Customer"
+          ],
+          [
+            "Process Return Request",
+            "Order"
+          ],
+          [
+            "Process Return Request",
+            "Return"
+          ],
+          [
+            "Receive Customer Order",
+            "Customer"
+          ],
+          [
+            "Receive Customer Order",
+            "Order"
+          ],
+          [
+            "Receive Payment",
+            "Invoice"
+          ],
+          [
+            "Reject Order",
+            "Customer"
+          ],
+          [
+            "Reject Order",
+            "Order"
+          ],
+          [
+            "Schedule Order Fulfillment",
+            "Order"
+          ],
+          [
+            "Send Invoice to Customer",
+            "Customer"
+          ],
+          [
+            "Send Invoice to Customer",
+            "Invoice"
+          ],
+          [
+            "Ship Order",
+            "Order"
+          ],
+          [
+            "Update Inventory",
+            "Product"
+          ],
+          [
+            "Validate Customer Order",
+            "Order"
+          ]
+        ],
+        "implied": 6,
+        "involved": 0,
+        "lens_seconds": 0.05546252,
+        "limit_reached": false,
+        "ocdfg_arcs": 40,
+        "ocpn_arcs": 78,
+        "ocpn_arcs_unsimplified": 94,
+        "orderings": {
+          "chained": 0,
+          "drawn": 84,
+          "total": 84
+        },
+        "repaired": 0,
+        "runtime_seconds": 2.697460161,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "CreditNote": "Issue Credit Note",
+        "Customer": "↺(→(Receive Customer Order, Perform Credit Check, ×(→(Approve Order, Send Invoice to Customer, ×(tau, Handle Payment Discrepancy, Issue Payment Reminder)), Reject Order), ×(tau, Process Return Request)), tau)",
+        "Dispute": "Handle Payment Discrepancy",
+        "Invoice": "→(Generate Invoice, Send Invoice to Customer, ×(→(Receive Payment, Apply Payment), Handle Payment Discrepancy, Issue Payment Reminder))",
+        "Order": "→(Receive Customer Order, Validate Customer Order, Perform Credit Check, ×(→(Approve Order, Schedule Order Fulfillment, Generate Pick List, Pack Items, Generate Shipping Label, Ship Order, Generate Invoice), Reject Order), ×(tau, Process Return Request), ×(tau, Apply Discount))",
+        "Payment": "→(Receive Payment, Apply Payment)",
+        "Product": "↺(→(Generate Pick List, Pick Items, Update Inventory), tau)",
+        "Return": "→(Process Return Request, Approve Return, Issue Credit Note)",
+        "Shipment": "→(Generate Shipping Label, Ship Order)"
+      },
+      "log": "LRMS O2C",
+      "ord": {
+        "cells_flowing": 22,
+        "exact": {
+          "arcs_flow": 22,
+          "entailed": 86,
+          "facts": 86,
+          "heuristic_arcs_flow": 22,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 1.942165666,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 84,
+              "typed": 86
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 86,
+          "search_capped": 0,
+          "stats_facts": 86,
+          "total": 86
+        },
+        "flow_layer": [
+          [
+            "Apply Discount",
+            "Order"
+          ],
+          [
+            "Apply Payment",
+            "Invoice"
+          ],
+          [
+            "Approve Order",
+            "Order"
+          ],
+          [
+            "Approve Return",
+            "Return"
+          ],
+          [
+            "Generate Invoice",
+            "Invoice"
+          ],
+          [
+            "Generate Invoice",
+            "Order"
+          ],
+          [
+            "Generate Pick List",
+            "Order"
+          ],
+          [
+            "Generate Shipping Label",
+            "Order"
+          ],
+          [
+            "Handle Payment Discrepancy",
+            "Invoice"
+          ],
+          [
+            "Issue Credit Note",
+            "Return"
+          ],
+          [
+            "Issue Payment Reminder",
+            "Invoice"
+          ],
+          [
+            "Pack Items",
+            "Order"
+          ],
+          [
+            "Perform Credit Check",
+            "Order"
+          ],
+          [
+            "Process Return Request",
+            "Order"
+          ],
+          [
+            "Process Return Request",
+            "Return"
+          ],
+          [
+            "Receive Customer Order",
+            "Order"
+          ],
+          [
+            "Receive Payment",
+            "Invoice"
+          ],
+          [
+            "Reject Order",
+            "Order"
+          ],
+          [
+            "Schedule Order Fulfillment",
+            "Order"
+          ],
+          [
+            "Send Invoice to Customer",
+            "Invoice"
+          ],
+          [
+            "Ship Order",
+            "Order"
+          ],
+          [
+            "Validate Customer Order",
+            "Order"
+          ]
+        ],
+        "implied": 14,
+        "involved": 3,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 22,
+        "ocpn_arcs": 48,
+        "ocpn_arcs_unsimplified": 60,
+        "orderings": {
+          "chained": 0,
+          "drawn": 84,
+          "total": 84
+        },
+        "repaired": 0,
+        "runtime_seconds": 1.462739108,
+        "seed": "Some(Greedy)"
+      },
+      "rec": {
+        "cells_flowing": 39,
+        "ocdfg_arcs": 42,
+        "ocpn_arcs": 90,
+        "ocpn_arcs_unsimplified": 98,
+        "ordering_facts": 86,
+        "orderings": {
+          "chained": 0,
+          "drawn": 84,
+          "total": 84
+        }
+      }
+    },
+    {
+      "activities": 12,
+      "dec": {
+        "cells_flowing": 20,
+        "facts": {
+          "by_kind": {
+            "EF-each": {
+              "distinct": 26,
+              "typed": 28
+            },
+            "EP-any": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EP-each": {
+              "distinct": 21,
+              "typed": 25
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 54,
+          "search_capped": 0,
+          "stats_facts": 54,
+          "total": 54
+        },
+        "flow_layer": [
+          [
+            "Approve PO",
+            "Purchase Order"
+          ],
+          [
+            "Approve PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO",
+            "Purchase Order"
+          ],
+          [
+            "Create PO",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO (Batch)",
+            "Purchase Order"
+          ],
+          [
+            "Create PO (Batch)",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Make Payment",
+            "Invoice"
+          ],
+          [
+            "Receive Goods",
+            "Goods Receipt"
+          ],
+          [
+            "Receive Goods",
+            "Purchase Order"
+          ],
+          [
+            "Receive Invoice",
+            "Invoice"
+          ],
+          [
+            "Receive Invoice",
+            "Purchase Order"
+          ],
+          [
+            "Reject PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Send PO to Supplier",
+            "Purchase Order"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Goods Receipt"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Invoice"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Purchase Order"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Goods Receipt"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Invoice"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Purchase Order"
+          ]
+        ],
+        "implied": 0,
+        "involved": 3,
+        "lens_seconds": 0.155811802,
+        "limit_reached": false,
+        "ocdfg_arcs": 56,
+        "ocpn_arcs": 67,
+        "ocpn_arcs_unsimplified": 96,
+        "orderings": {
+          "chained": 0,
+          "drawn": 22,
+          "total": 23
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.034038034,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 6,
+        "cells_flowing": 6,
+        "divergence": {
+          "Goods Receipt": [
+            2,
+            3
+          ],
+          "Invoice": [
+            3,
+            4
+          ],
+          "Payment": [
+            1,
+            1
+          ],
+          "Purchase Order": [
+            6,
+            8
+          ],
+          "Purchase Requisition": [
+            1,
+            5
+          ],
+          "Supplier": [
+            2,
+            2
+          ]
+        },
+        "dropped": [
+          "Goods Receipt",
+          "Invoice",
+          "Purchase Order",
+          "Supplier"
+        ],
+        "ocdfg_arcs": 13,
+        "ocpn_arcs": 14,
+        "ocpn_arcs_unsimplified": 20,
+        "orderings": {
+          "chained": 0,
+          "drawn": 4,
+          "shown": 4,
+          "total": 23
+        }
+      },
+      "file": "02_p2p.xml",
+      "imf": {
+        "cells_flowing": 18,
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 29,
+              "typed": 29
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 29,
+          "search_capped": 0,
+          "stats_facts": 29,
+          "total": 29
+        },
+        "flow_layer": [
+          [
+            "Approve PO",
+            "Purchase Order"
+          ],
+          [
+            "Approve PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO",
+            "Purchase Order"
+          ],
+          [
+            "Create PO",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO (Batch)",
+            "Purchase Order"
+          ],
+          [
+            "Create PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Make Payment",
+            "Invoice"
+          ],
+          [
+            "Make Payment",
+            "Supplier"
+          ],
+          [
+            "Receive Goods",
+            "Purchase Order"
+          ],
+          [
+            "Receive Invoice",
+            "Invoice"
+          ],
+          [
+            "Receive Invoice",
+            "Purchase Order"
+          ],
+          [
+            "Reject PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Send PO to Supplier",
+            "Purchase Order"
+          ],
+          [
+            "Send PO to Supplier",
+            "Supplier"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Invoice"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Purchase Order"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Invoice"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Purchase Order"
+          ]
+        ],
+        "implied": 0,
+        "involved": 5,
+        "lens_seconds": 0.012620057,
+        "limit_reached": false,
+        "ocdfg_arcs": 44,
+        "ocpn_arcs": 67,
+        "ocpn_arcs_unsimplified": 88,
+        "orderings": {
+          "chained": 0,
+          "drawn": 22,
+          "total": 23
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.124217355,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Goods Receipt": "∧(Receive Goods, ×(tau, Three-way Match - Mismatch Found), Three-way Match - Successful)",
+        "Invoice": "→(∧(Receive Invoice, ×(tau, Three-way Match - Mismatch Found), Three-way Match - Successful), Make Payment)",
+        "Payment": "Make Payment",
+        "Purchase Order": "→(∧(×(tau, Create PO), ×(tau, Create PO (Batch))), Approve PO, Send PO to Supplier, ↺(∧(Receive Invoice, →(Receive Goods, ×(tau, Three-way Match - Mismatch Found), Three-way Match - Successful)), tau))",
+        "Purchase Requisition": "∧(→(Create PR, ×(→(Approve PR, ×(tau, Create PO)), Reject PR)), Create PO (Batch))",
+        "Supplier": "→(↺(Send PO to Supplier, tau), ↺(Make Payment, tau))"
+      },
+      "log": "LRMS P2P",
+      "ord": {
+        "cells_flowing": 18,
+        "exact": {
+          "arcs_flow": 37,
+          "entailed": 23,
+          "facts": 23,
+          "heuristic_arcs_flow": 37,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 0.067272345,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 23,
+              "typed": 23
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 23,
+          "search_capped": 0,
+          "stats_facts": 23,
+          "total": 23
+        },
+        "flow_layer": [
+          [
+            "Approve PO",
+            "Purchase Order"
+          ],
+          [
+            "Approve PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO",
+            "Purchase Order"
+          ],
+          [
+            "Create PO",
+            "Purchase Requisition"
+          ],
+          [
+            "Create PO (Batch)",
+            "Purchase Order"
+          ],
+          [
+            "Create PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Make Payment",
+            "Invoice"
+          ],
+          [
+            "Make Payment",
+            "Supplier"
+          ],
+          [
+            "Receive Goods",
+            "Goods Receipt"
+          ],
+          [
+            "Receive Goods",
+            "Purchase Order"
+          ],
+          [
+            "Receive Invoice",
+            "Purchase Order"
+          ],
+          [
+            "Reject PR",
+            "Purchase Requisition"
+          ],
+          [
+            "Send PO to Supplier",
+            "Purchase Order"
+          ],
+          [
+            "Send PO to Supplier",
+            "Supplier"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Goods Receipt"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Invoice"
+          ],
+          [
+            "Three-way Match - Mismatch Found",
+            "Purchase Order"
+          ],
+          [
+            "Three-way Match - Successful",
+            "Purchase Order"
+          ]
+        ],
+        "implied": 0,
+        "involved": 5,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 37,
+        "ocpn_arcs": 65,
+        "ocpn_arcs_unsimplified": 80,
+        "orderings": {
+          "chained": 0,
+          "drawn": 23,
+          "total": 23
+        },
+        "repaired": 1,
+        "runtime_seconds": 0.044336498,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 23,
+        "ocdfg_arcs": 60,
+        "ocpn_arcs": 79,
+        "ocpn_arcs_unsimplified": 110,
+        "ordering_facts": 23,
+        "orderings": {
+          "chained": 0,
+          "drawn": 23,
+          "total": 23
+        }
+      }
+    },
+    {
+      "activities": 24,
+      "dec": {
+        "cells_flowing": 31,
+        "facts": {
+          "by_kind": {
+            "EF-all": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-each": {
+              "distinct": 33,
+              "typed": 36
+            },
+            "EP-all": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EP-each": {
+              "distinct": 201,
+              "typed": 204
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 242,
+          "search_capped": 0,
+          "stats_facts": 242,
+          "total": 242
+        },
+        "flow_layer": [
+          [
+            "Approve Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Attend Orientation Training",
+            "Candidate"
+          ],
+          [
+            "Candidate Accept Offer",
+            "Candidate"
+          ],
+          [
+            "Candidate Reject Offer",
+            "Candidate"
+          ],
+          [
+            "Complete Assessment",
+            "Candidate"
+          ],
+          [
+            "Complete Background Check",
+            "Candidate"
+          ],
+          [
+            "Complete HR Paperwork",
+            "Candidate"
+          ],
+          [
+            "Complete Onboarding",
+            "Candidate"
+          ],
+          [
+            "Conduct Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Conduct Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Conduct Panel Interview",
+            "Interviewer"
+          ],
+          [
+            "Create Job Requisition",
+            "HiringManager"
+          ],
+          [
+            "Create Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Evaluate Interview",
+            "Candidate"
+          ],
+          [
+            "Evaluate Interview",
+            "HiringManager"
+          ],
+          [
+            "Initiate Background Check",
+            "Candidate"
+          ],
+          [
+            "Post Job Opening",
+            "JobRequisition"
+          ],
+          [
+            "Prepare Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Prepare Offer Letter",
+            "HiringManager"
+          ],
+          [
+            "Review Assessment",
+            "Candidate"
+          ],
+          [
+            "Review Assessment",
+            "HiringManager"
+          ],
+          [
+            "Schedule Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Schedule Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Schedule Panel Interview",
+            "Interviewer"
+          ],
+          [
+            "Screen Resume",
+            "Candidate"
+          ],
+          [
+            "Send Assessment",
+            "Candidate"
+          ],
+          [
+            "Send Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Send Rejection Letter",
+            "Candidate"
+          ],
+          [
+            "Start Onboarding",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "JobRequisition"
+          ]
+        ],
+        "implied": 7,
+        "involved": 0,
+        "lens_seconds": 0.090340464,
+        "limit_reached": false,
+        "ocdfg_arcs": 37,
+        "ocpn_arcs": 84,
+        "ocpn_arcs_unsimplified": 102,
+        "orderings": {
+          "chained": 0,
+          "drawn": 206,
+          "total": 209
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.167660281,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 25,
+        "divergence": {
+          "Assessment": [
+            3,
+            3
+          ],
+          "Candidate": [
+            0,
+            21
+          ],
+          "HiringManager": [
+            4,
+            4
+          ],
+          "Interviewer": [
+            2,
+            2
+          ],
+          "JobRequisition": [
+            1,
+            4
+          ],
+          "Recruiter": [
+            4,
+            4
+          ]
+        },
+        "dropped": [
+          "Assessment",
+          "HiringManager",
+          "Interviewer",
+          "Recruiter"
+        ],
+        "ocdfg_arcs": 28,
+        "ocpn_arcs": 60,
+        "ocpn_arcs_unsimplified": 64,
+        "orderings": {
+          "chained": 0,
+          "drawn": 203,
+          "shown": 203,
+          "total": 209
+        }
+      },
+      "file": "03_hiring.xml",
+      "imf": {
+        "cells_flowing": 38,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 10,
+              "typed": 10
+            },
+            "never": {
+              "distinct": 13,
+              "typed": 13
+            },
+            "order": {
+              "distinct": 209,
+              "typed": 209
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 232,
+          "search_capped": 0,
+          "stats_facts": 232,
+          "total": 232
+        },
+        "flow_layer": [
+          [
+            "Approve Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Attend Orientation Training",
+            "Candidate"
+          ],
+          [
+            "Candidate Accept Offer",
+            "Candidate"
+          ],
+          [
+            "Candidate Reject Offer",
+            "Candidate"
+          ],
+          [
+            "Complete Assessment",
+            "Assessment"
+          ],
+          [
+            "Complete Assessment",
+            "Candidate"
+          ],
+          [
+            "Complete Background Check",
+            "Candidate"
+          ],
+          [
+            "Complete HR Paperwork",
+            "Candidate"
+          ],
+          [
+            "Complete Onboarding",
+            "Candidate"
+          ],
+          [
+            "Conduct Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Conduct Initial Interview",
+            "Recruiter"
+          ],
+          [
+            "Conduct Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Conduct Panel Interview",
+            "Interviewer"
+          ],
+          [
+            "Create Job Requisition",
+            "HiringManager"
+          ],
+          [
+            "Create Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Evaluate Interview",
+            "Candidate"
+          ],
+          [
+            "Evaluate Interview",
+            "HiringManager"
+          ],
+          [
+            "Initiate Background Check",
+            "Candidate"
+          ],
+          [
+            "Post Job Opening",
+            "JobRequisition"
+          ],
+          [
+            "Post Job Opening",
+            "Recruiter"
+          ],
+          [
+            "Prepare Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Prepare Offer Letter",
+            "HiringManager"
+          ],
+          [
+            "Review Assessment",
+            "Assessment"
+          ],
+          [
+            "Review Assessment",
+            "Candidate"
+          ],
+          [
+            "Review Assessment",
+            "HiringManager"
+          ],
+          [
+            "Schedule Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Schedule Initial Interview",
+            "Recruiter"
+          ],
+          [
+            "Schedule Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Schedule Panel Interview",
+            "Interviewer"
+          ],
+          [
+            "Screen Resume",
+            "Candidate"
+          ],
+          [
+            "Screen Resume",
+            "Recruiter"
+          ],
+          [
+            "Send Assessment",
+            "Assessment"
+          ],
+          [
+            "Send Assessment",
+            "Candidate"
+          ],
+          [
+            "Send Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Send Rejection Letter",
+            "Candidate"
+          ],
+          [
+            "Start Onboarding",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "JobRequisition"
+          ]
+        ],
+        "implied": 0,
+        "involved": 0,
+        "lens_seconds": 0.008655001,
+        "limit_reached": false,
+        "ocdfg_arcs": 46,
+        "ocpn_arcs": 108,
+        "ocpn_arcs_unsimplified": 132,
+        "orderings": {
+          "chained": 0,
+          "drawn": 209,
+          "total": 209
+        },
+        "repaired": 0,
+        "runtime_seconds": 5.294377193,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Assessment": "↺(→(Send Assessment, Complete Assessment, Review Assessment), tau)",
+        "Candidate": "→(Submit Application, Screen Resume, ×(tau, →(Schedule Initial Interview, Conduct Initial Interview, ×(tau, →(Send Assessment, Complete Assessment, Review Assessment, ×(tau, →(Schedule Panel Interview, Conduct Panel Interview, Evaluate Interview, ×(tau, →(Initiate Background Check, Complete Background Check)))))))), ×(→(Prepare Offer Letter, Send Offer Letter, ×(→(Candidate Accept Offer, Start Onboarding, Complete HR Paperwork, Attend Orientation Training, Complete Onboarding), Candidate Reject Offer)), Send Rejection Letter))",
+        "HiringManager": "→(↺(Create Job Requisition, tau), ↺(→(Review Assessment, ×(tau, →(Evaluate Interview, ×(tau, Prepare Offer Letter)))), tau))",
+        "Interviewer": "↺(→(Schedule Panel Interview, Conduct Panel Interview), tau)",
+        "JobRequisition": "→(Create Job Requisition, Approve Job Requisition, Post Job Opening, ↺(Submit Application, tau))",
+        "Recruiter": "→(↺(Post Job Opening, tau), ↺(→(Screen Resume, ×(tau, →(Schedule Initial Interview, Conduct Initial Interview))), tau))"
+      },
+      "log": "LRMS Hiring",
+      "ord": {
+        "cells_flowing": 29,
+        "exact": {
+          "arcs_flow": 34,
+          "entailed": 209,
+          "facts": 209,
+          "heuristic_arcs_flow": 34,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 65.776786327,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 209,
+              "typed": 209
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 209,
+          "search_capped": 0,
+          "stats_facts": 209,
+          "total": 209
+        },
+        "flow_layer": [
+          [
+            "Approve Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Attend Orientation Training",
+            "Candidate"
+          ],
+          [
+            "Candidate Accept Offer",
+            "Candidate"
+          ],
+          [
+            "Candidate Reject Offer",
+            "Candidate"
+          ],
+          [
+            "Complete Assessment",
+            "Candidate"
+          ],
+          [
+            "Complete Background Check",
+            "Candidate"
+          ],
+          [
+            "Complete HR Paperwork",
+            "Candidate"
+          ],
+          [
+            "Complete Onboarding",
+            "Candidate"
+          ],
+          [
+            "Conduct Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Conduct Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Create Job Requisition",
+            "HiringManager"
+          ],
+          [
+            "Create Job Requisition",
+            "JobRequisition"
+          ],
+          [
+            "Evaluate Interview",
+            "Candidate"
+          ],
+          [
+            "Initiate Background Check",
+            "Candidate"
+          ],
+          [
+            "Post Job Opening",
+            "JobRequisition"
+          ],
+          [
+            "Post Job Opening",
+            "Recruiter"
+          ],
+          [
+            "Prepare Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Review Assessment",
+            "Candidate"
+          ],
+          [
+            "Review Assessment",
+            "HiringManager"
+          ],
+          [
+            "Schedule Initial Interview",
+            "Candidate"
+          ],
+          [
+            "Schedule Panel Interview",
+            "Candidate"
+          ],
+          [
+            "Screen Resume",
+            "Candidate"
+          ],
+          [
+            "Screen Resume",
+            "Recruiter"
+          ],
+          [
+            "Send Assessment",
+            "Candidate"
+          ],
+          [
+            "Send Offer Letter",
+            "Candidate"
+          ],
+          [
+            "Send Rejection Letter",
+            "Candidate"
+          ],
+          [
+            "Start Onboarding",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "Candidate"
+          ],
+          [
+            "Submit Application",
+            "JobRequisition"
+          ]
+        ],
+        "implied": 7,
+        "involved": 2,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 34,
+        "ocpn_arcs": 80,
+        "ocpn_arcs_unsimplified": 100,
+        "orderings": {
+          "chained": 4,
+          "drawn": 205,
+          "total": 209
+        },
+        "repaired": 0,
+        "runtime_seconds": 10.061549668,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 38,
+        "ocdfg_arcs": 46,
+        "ocpn_arcs": 108,
+        "ocpn_arcs_unsimplified": 132,
+        "ordering_facts": 209,
+        "orderings": {
+          "chained": 0,
+          "drawn": 209,
+          "total": 209
+        }
+      }
+    },
+    {
+      "activities": 9,
+      "dec": {
+        "cells_flowing": 13,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "EF-each": {
+              "distinct": 23,
+              "typed": 24
+            },
+            "EP-each": {
+              "distinct": 37,
+              "typed": 38
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 63,
+          "search_capped": 0,
+          "stats_facts": 63,
+          "total": 63
+        },
+        "flow_layer": [
+          [
+            "Appointment Scheduling",
+            "Patient"
+          ],
+          [
+            "Assign Bed",
+            "Patient"
+          ],
+          [
+            "Diagnostic Test Order",
+            "Patient"
+          ],
+          [
+            "Diagnostic Test Order",
+            "Physician"
+          ],
+          [
+            "Initial Evaluation",
+            "Nurse"
+          ],
+          [
+            "Initial Evaluation",
+            "Patient"
+          ],
+          [
+            "Insurance Verification",
+            "Patient"
+          ],
+          [
+            "Patient Arrival",
+            "Patient"
+          ],
+          [
+            "Perform Diagnostic Test",
+            "Patient"
+          ],
+          [
+            "Pre-Admission Consultation",
+            "Patient"
+          ],
+          [
+            "Pre-Admission Consultation",
+            "Physician"
+          ],
+          [
+            "Registration",
+            "Nurse"
+          ],
+          [
+            "Registration",
+            "Patient"
+          ]
+        ],
+        "implied": 5,
+        "involved": 0,
+        "lens_seconds": 0.415150632,
+        "limit_reached": false,
+        "ocdfg_arcs": 14,
+        "ocpn_arcs": 34,
+        "ocpn_arcs_unsimplified": 62,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.031279303,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 14,
+        "divergence": {
+          "Bed": [
+            1,
+            1
+          ],
+          "DiagnosticEquipment": [
+            1,
+            1
+          ],
+          "InsuranceCompany": [
+            1,
+            1
+          ],
+          "LabTechnician": [
+            1,
+            1
+          ],
+          "Nurse": [
+            2,
+            2
+          ],
+          "Patient": [
+            0,
+            9
+          ],
+          "Physician": [
+            2,
+            2
+          ],
+          "Room": [
+            1,
+            1
+          ]
+        },
+        "dropped": [
+          "Nurse",
+          "Physician"
+        ],
+        "ocdfg_arcs": 13,
+        "ocpn_arcs": 40,
+        "ocpn_arcs_unsimplified": 60,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "shown": 36,
+          "total": 36
+        }
+      },
+      "file": "04_hospital.xml",
+      "imf": {
+        "cells_flowing": 11,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 1,
+              "typed": 1
+            },
+            "order": {
+              "distinct": 36,
+              "typed": 36
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 37,
+          "search_capped": 0,
+          "stats_facts": 37,
+          "total": 37
+        },
+        "flow_layer": [
+          [
+            "Appointment Scheduling",
+            "Patient"
+          ],
+          [
+            "Assign Bed",
+            "Patient"
+          ],
+          [
+            "Diagnostic Test Order",
+            "Patient"
+          ],
+          [
+            "Initial Evaluation",
+            "Nurse"
+          ],
+          [
+            "Initial Evaluation",
+            "Patient"
+          ],
+          [
+            "Insurance Verification",
+            "Patient"
+          ],
+          [
+            "Patient Arrival",
+            "Patient"
+          ],
+          [
+            "Perform Diagnostic Test",
+            "Patient"
+          ],
+          [
+            "Pre-Admission Consultation",
+            "Patient"
+          ],
+          [
+            "Registration",
+            "Nurse"
+          ],
+          [
+            "Registration",
+            "Patient"
+          ]
+        ],
+        "implied": 5,
+        "involved": 2,
+        "lens_seconds": 0.015292733,
+        "limit_reached": false,
+        "ocdfg_arcs": 10,
+        "ocpn_arcs": 26,
+        "ocpn_arcs_unsimplified": 42,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.197412066,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Bed": "↺(Assign Bed, tau)",
+        "DiagnosticEquipment": "↺(Perform Diagnostic Test, tau)",
+        "InsuranceCompany": "↺(Insurance Verification, tau)",
+        "LabTechnician": "↺(Perform Diagnostic Test, tau)",
+        "Nurse": "↺(→(Registration, Initial Evaluation), tau)",
+        "Patient": "→(Pre-Admission Consultation, Insurance Verification, Appointment Scheduling, Patient Arrival, Registration, Initial Evaluation, Assign Bed, ×(tau, →(Diagnostic Test Order, Perform Diagnostic Test)))",
+        "Physician": "∧(↺(Diagnostic Test Order, tau), ↺(Pre-Admission Consultation, tau))",
+        "Room": "↺(Assign Bed, tau)"
+      },
+      "log": "LRMS Hospital",
+      "ord": {
+        "cells_flowing": 9,
+        "exact": {
+          "arcs_flow": 8,
+          "entailed": 36,
+          "facts": 36,
+          "heuristic_arcs_flow": 8,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 0.147475008,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 36,
+              "typed": 36
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 36,
+          "search_capped": 0,
+          "stats_facts": 36,
+          "total": 36
+        },
+        "flow_layer": [
+          [
+            "Appointment Scheduling",
+            "Patient"
+          ],
+          [
+            "Assign Bed",
+            "Patient"
+          ],
+          [
+            "Diagnostic Test Order",
+            "Patient"
+          ],
+          [
+            "Initial Evaluation",
+            "Patient"
+          ],
+          [
+            "Insurance Verification",
+            "Patient"
+          ],
+          [
+            "Patient Arrival",
+            "Patient"
+          ],
+          [
+            "Perform Diagnostic Test",
+            "Patient"
+          ],
+          [
+            "Pre-Admission Consultation",
+            "Patient"
+          ],
+          [
+            "Registration",
+            "Patient"
+          ]
+        ],
+        "implied": 7,
+        "involved": 2,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 8,
+        "ocpn_arcs": 20,
+        "ocpn_arcs_unsimplified": 34,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.161709002,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 18,
+        "ocdfg_arcs": 19,
+        "ocpn_arcs": 54,
+        "ocpn_arcs_unsimplified": 92,
+        "ordering_facts": 36,
+        "orderings": {
+          "chained": 0,
+          "drawn": 36,
+          "total": 36
+        }
+      }
+    },
+    {
+      "activities": 18,
+      "dec": {
+        "cells_flowing": 27,
+        "facts": {
+          "by_kind": {
+            "AS-each": {
+              "distinct": 18,
+              "typed": 18
+            },
+            "EF-each": {
+              "distinct": 13,
+              "typed": 13
+            },
+            "EP-each": {
+              "distinct": 48,
+              "typed": 48
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 79,
+          "search_capped": 0,
+          "stats_facts": 79,
+          "total": 79
+        },
+        "flow_layer": [
+          [
+            "A_Accepted",
+            "Application"
+          ],
+          [
+            "A_Accepted",
+            "Case_R"
+          ],
+          [
+            "A_Cancelled",
+            "Application"
+          ],
+          [
+            "A_Cancelled",
+            "Case_R"
+          ],
+          [
+            "A_Complete",
+            "Application"
+          ],
+          [
+            "A_Complete",
+            "Case_R"
+          ],
+          [
+            "A_Concept",
+            "Application"
+          ],
+          [
+            "A_Create Application",
+            "Application"
+          ],
+          [
+            "A_Denied",
+            "Application"
+          ],
+          [
+            "A_Denied",
+            "Case_R"
+          ],
+          [
+            "A_Incomplete",
+            "Application"
+          ],
+          [
+            "A_Pending",
+            "Application"
+          ],
+          [
+            "A_Submitted",
+            "Application"
+          ],
+          [
+            "A_Validating",
+            "Application"
+          ],
+          [
+            "O_Accepted",
+            "Offer"
+          ],
+          [
+            "O_Cancelled",
+            "Offer"
+          ],
+          [
+            "O_Create Offer",
+            "Case_R"
+          ],
+          [
+            "O_Create Offer",
+            "Offer"
+          ],
+          [
+            "O_Created",
+            "Case_R"
+          ],
+          [
+            "O_Created",
+            "Offer"
+          ],
+          [
+            "O_Refused",
+            "Case_R"
+          ],
+          [
+            "O_Refused",
+            "Offer"
+          ],
+          [
+            "O_Returned",
+            "Offer"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "Case_R"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "Offer"
+          ],
+          [
+            "O_Sent (online only)",
+            "Case_R"
+          ],
+          [
+            "O_Sent (online only)",
+            "Offer"
+          ]
+        ],
+        "implied": 0,
+        "involved": 9,
+        "lens_seconds": 2.216634987,
+        "limit_reached": false,
+        "ocdfg_arcs": 85,
+        "ocpn_arcs": 106,
+        "ocpn_arcs_unsimplified": 132,
+        "orderings": {
+          "chained": 0,
+          "drawn": 65,
+          "total": 65
+        },
+        "repaired": 0,
+        "runtime_seconds": 0.669305934,
+        "seed": "Some(Handoff)"
+      },
+      "del": {
+        "activities_lost": 0,
+        "cells_flowing": 18,
+        "divergence": {
+          "Application": [
+            2,
+            10
+          ],
+          "Case_R": [
+            18,
+            18
+          ],
+          "Offer": [
+            0,
+            8
+          ]
+        },
+        "dropped": [
+          "Case_R"
+        ],
+        "ocdfg_arcs": 35,
+        "ocpn_arcs": 50,
+        "ocpn_arcs_unsimplified": 52,
+        "orderings": {
+          "chained": 0,
+          "drawn": 65,
+          "shown": 65,
+          "total": 65
+        }
+      },
+      "file": "bpic2017-no-W.xml.gz",
+      "imf": {
+        "cells_flowing": 30,
+        "facts": {
+          "by_kind": {
+            "looped": {
+              "distinct": 9,
+              "typed": 9
+            },
+            "never": {
+              "distinct": 7,
+              "typed": 7
+            },
+            "order": {
+              "distinct": 65,
+              "typed": 65
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 81,
+          "search_capped": 0,
+          "stats_facts": 81,
+          "total": 81
+        },
+        "flow_layer": [
+          [
+            "A_Accepted",
+            "Application"
+          ],
+          [
+            "A_Cancelled",
+            "Application"
+          ],
+          [
+            "A_Complete",
+            "Application"
+          ],
+          [
+            "A_Complete",
+            "Case_R"
+          ],
+          [
+            "A_Concept",
+            "Application"
+          ],
+          [
+            "A_Concept",
+            "Case_R"
+          ],
+          [
+            "A_Create Application",
+            "Application"
+          ],
+          [
+            "A_Create Application",
+            "Case_R"
+          ],
+          [
+            "A_Denied",
+            "Application"
+          ],
+          [
+            "A_Denied",
+            "Case_R"
+          ],
+          [
+            "A_Incomplete",
+            "Application"
+          ],
+          [
+            "A_Pending",
+            "Application"
+          ],
+          [
+            "A_Pending",
+            "Case_R"
+          ],
+          [
+            "A_Submitted",
+            "Application"
+          ],
+          [
+            "A_Submitted",
+            "Case_R"
+          ],
+          [
+            "A_Validating",
+            "Application"
+          ],
+          [
+            "O_Accepted",
+            "Case_R"
+          ],
+          [
+            "O_Accepted",
+            "Offer"
+          ],
+          [
+            "O_Cancelled",
+            "Offer"
+          ],
+          [
+            "O_Create Offer",
+            "Case_R"
+          ],
+          [
+            "O_Create Offer",
+            "Offer"
+          ],
+          [
+            "O_Created",
+            "Case_R"
+          ],
+          [
+            "O_Created",
+            "Offer"
+          ],
+          [
+            "O_Refused",
+            "Case_R"
+          ],
+          [
+            "O_Refused",
+            "Offer"
+          ],
+          [
+            "O_Returned",
+            "Offer"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "Case_R"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "Offer"
+          ],
+          [
+            "O_Sent (online only)",
+            "Case_R"
+          ],
+          [
+            "O_Sent (online only)",
+            "Offer"
+          ]
+        ],
+        "implied": 0,
+        "involved": 6,
+        "lens_seconds": 0.441327814,
+        "limit_reached": false,
+        "ocdfg_arcs": 101,
+        "ocpn_arcs": 108,
+        "ocpn_arcs_unsimplified": 114,
+        "orderings": {
+          "chained": 0,
+          "drawn": 65,
+          "total": 65
+        },
+        "repaired": 0,
+        "runtime_seconds": 1.758301585,
+        "seed": "Some(Handoff)"
+      },
+      "imf_trees": {
+        "Application": "→(A_Create Application, ×(tau, A_Submitted), A_Concept, A_Accepted, A_Complete, ×(tau, ↺(→(A_Validating, ×(tau, A_Incomplete)), tau)), ×(A_Cancelled, A_Denied, A_Pending))",
+        "Case_R": "↺(×(A_Accepted, A_Cancelled, →(O_Sent (mail and online), ×(tau, ∧(A_Complete, ×(tau, O_Sent (online only))))), →(↺(→(A_Create Application, ×(tau, A_Submitted)), tau), A_Concept), →(A_Denied, O_Refused), A_Incomplete, A_Validating, O_Cancelled, →(O_Create Offer, O_Created), →(O_Accepted, A_Pending), O_Returned), tau)",
+        "Offer": "→(O_Create Offer, O_Created, ×(O_Sent (mail and online), O_Sent (online only)), ×(tau, O_Returned), ×(O_Accepted, O_Cancelled, O_Refused))"
+      },
+      "log": "BPIC2017",
+      "ord": {
+        "cells_flowing": 18,
+        "exact": {
+          "arcs_flow": 37,
+          "entailed": 65,
+          "facts": 65,
+          "heuristic_arcs_flow": 37,
+          "limit_reached": false,
+          "max_work": 100000000000,
+          "seconds": 1.74885383,
+          "seed": "Some(Exact)"
+        },
+        "facts": {
+          "by_kind": {
+            "order": {
+              "distinct": 65,
+              "typed": 65
+            }
+          },
+          "capped": 0,
+          "entailed_by_flow_layer": 65,
+          "search_capped": 0,
+          "stats_facts": 65,
+          "total": 65
+        },
+        "flow_layer": [
+          [
+            "A_Accepted",
+            "Application"
+          ],
+          [
+            "A_Cancelled",
+            "Application"
+          ],
+          [
+            "A_Complete",
+            "Application"
+          ],
+          [
+            "A_Concept",
+            "Application"
+          ],
+          [
+            "A_Create Application",
+            "Application"
+          ],
+          [
+            "A_Denied",
+            "Application"
+          ],
+          [
+            "A_Incomplete",
+            "Application"
+          ],
+          [
+            "A_Pending",
+            "Application"
+          ],
+          [
+            "A_Submitted",
+            "Application"
+          ],
+          [
+            "A_Validating",
+            "Application"
+          ],
+          [
+            "O_Accepted",
+            "Offer"
+          ],
+          [
+            "O_Cancelled",
+            "Offer"
+          ],
+          [
+            "O_Create Offer",
+            "Offer"
+          ],
+          [
+            "O_Created",
+            "Offer"
+          ],
+          [
+            "O_Refused",
+            "Offer"
+          ],
+          [
+            "O_Returned",
+            "Offer"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "Offer"
+          ],
+          [
+            "O_Sent (online only)",
+            "Offer"
+          ]
+        ],
+        "implied": 0,
+        "involved": 18,
+        "lens_seconds": 0.0,
+        "limit_reached": false,
+        "ocdfg_arcs": 35,
+        "ocpn_arcs": 50,
+        "ocpn_arcs_unsimplified": 54,
+        "orderings": {
+          "chained": 0,
+          "drawn": 65,
+          "total": 65
+        },
+        "repaired": 0,
+        "runtime_seconds": 1.440271354,
+        "seed": "Some(Handoff)"
+      },
+      "rec": {
+        "cells_flowing": 36,
+        "ocdfg_arcs": 218,
+        "ocpn_arcs": 104,
+        "ocpn_arcs_unsimplified": 112,
+        "ordering_facts": 65,
+        "orderings": {
+          "chained": 0,
+          "drawn": 65,
+          "total": 65
+        }
+      }
+    }
+  ],
+  "ocpn_discovery": "reflow_eval::ocpn_options() (IMf 0.2 with guard_empty_cut_parts), arcs after simplify_silent per type net",
+  "reflow_options": {
+    "abstraction": "ordering",
+    "expand": false,
+    "lifetimeShare": 0.95,
+    "maxWork": 2500000000,
+    "search": "heuristic",
+    "theta": 0.95
+  }
+}

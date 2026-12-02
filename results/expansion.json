@@ -1,0 +1,1563 @@
+{
+  "corpus": {
+    "expansion": {
+      "ocdfg": 324,
+      "ocpn": 531
+    },
+    "recorded": {
+      "ocdfg": 755,
+      "ocpn": 912
+    },
+    "removed_ocdfg_percent": 57.08609271523179,
+    "removed_ocpn_percent": 41.776315789473685
+  },
+  "logs": [
+    {
+      "added_in_flow_log": 0,
+      "admitted": [],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 24,
+          "ocpn": 40
+        },
+        "recorded": {
+          "ocdfg": 225,
+          "ocpn": 163
+        },
+        "reduction": {
+          "ocdfg": 24,
+          "ocpn": 40
+        }
+      },
+      "file": "order-management.xml",
+      "kept": [],
+      "kept_tuples": 0,
+      "limit_reached": false,
+      "log": "Order Mgmt.",
+      "orderings": {
+        "beyond": 0,
+        "beyond_pairs": [],
+        "expanded": 36,
+        "expansion_layer": {
+          "chained": 12,
+          "drawn": 24
+        },
+        "lost": [],
+        "recorded": 36,
+        "reduction_layer_on_expanded": {
+          "chained": 12,
+          "drawn": 24
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 12,
+          "drawn": 24
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 0,
+        "cells": [],
+        "expansion_layer": {
+          "chained": 12,
+          "drawn": 24
+        },
+        "orderings": 36,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 36
+        }
+      },
+      "tuples": 0
+    },
+    {
+      "added_in_flow_log": 22745,
+      "admitted": [
+        {
+          "activity": "Bring to Loading Bay",
+          "kept": true,
+          "object_type": "Vehicle",
+          "outside_lifetime": 1,
+          "tuples": 1292
+        },
+        {
+          "activity": "Collect Goods",
+          "kept": true,
+          "object_type": "Container",
+          "outside_lifetime": 0,
+          "tuples": 10489
+        },
+        {
+          "activity": "Collect Goods",
+          "kept": true,
+          "object_type": "Transport Document",
+          "outside_lifetime": 187,
+          "tuples": 10553
+        },
+        {
+          "activity": "Order Empty Containers",
+          "kept": true,
+          "object_type": "Vehicle",
+          "outside_lifetime": 0,
+          "tuples": 411
+        }
+      ],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 45,
+          "ocpn": 78
+        },
+        "recorded": {
+          "ocdfg": 49,
+          "ocpn": 94
+        },
+        "reduction": {
+          "ocdfg": 24,
+          "ocpn": 53
+        }
+      },
+      "file": "ContainerLogistics.xml",
+      "kept": [
+        "Bring to Loading Bay / Vehicle",
+        "Collect Goods / Container",
+        "Collect Goods / Transport Document",
+        "Order Empty Containers / Vehicle"
+      ],
+      "kept_tuples": 22745,
+      "limit_reached": false,
+      "log": "Container Log.",
+      "orderings": {
+        "beyond": 12,
+        "beyond_pairs": [
+          [
+            "Book Vehicles",
+            "Collect Goods"
+          ],
+          [
+            "Collect Goods",
+            "Bring to Loading Bay"
+          ],
+          [
+            "Collect Goods",
+            "Depart"
+          ],
+          [
+            "Collect Goods",
+            "Drive to Terminal"
+          ],
+          [
+            "Collect Goods",
+            "Load to Vehicle"
+          ],
+          [
+            "Collect Goods",
+            "Place in Stock"
+          ],
+          [
+            "Collect Goods",
+            "Reschedule Container"
+          ],
+          [
+            "Collect Goods",
+            "Weigh"
+          ],
+          [
+            "Create Transport Document",
+            "Collect Goods"
+          ],
+          [
+            "Order Empty Containers",
+            "Collect Goods"
+          ],
+          [
+            "Pick Up Empty Container",
+            "Collect Goods"
+          ],
+          [
+            "Reschedule Container",
+            "Bring to Loading Bay"
+          ]
+        ],
+        "expanded": 65,
+        "expansion_layer": {
+          "chained": 10,
+          "drawn": 55
+        },
+        "lost": [],
+        "recorded": 53,
+        "reduction_layer_on_expanded": {
+          "chained": 17,
+          "drawn": 43
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 10,
+          "drawn": 43
+        }
+      },
+      "outside_lifetime": 188,
+      "saturated": {
+        "beyond": 26,
+        "cells": [
+          {
+            "activity": "Bring to Loading Bay",
+            "object_type": "Transport Document",
+            "tuples": 1969
+          },
+          {
+            "activity": "Bring to Loading Bay",
+            "object_type": "Vehicle",
+            "tuples": 1292
+          },
+          {
+            "activity": "Collect Goods",
+            "object_type": "Container",
+            "tuples": 10489
+          },
+          {
+            "activity": "Collect Goods",
+            "object_type": "Transport Document",
+            "tuples": 10553
+          },
+          {
+            "activity": "Drive to Terminal",
+            "object_type": "Transport Document",
+            "tuples": 1989
+          },
+          {
+            "activity": "Load Truck",
+            "object_type": "Transport Document",
+            "tuples": 10553
+          },
+          {
+            "activity": "Load to Vehicle",
+            "object_type": "Transport Document",
+            "tuples": 1966
+          },
+          {
+            "activity": "Order Empty Containers",
+            "object_type": "Vehicle",
+            "tuples": 411
+          },
+          {
+            "activity": "Pick Up Empty Container",
+            "object_type": "Transport Document",
+            "tuples": 1995
+          },
+          {
+            "activity": "Place in Stock",
+            "object_type": "Transport Document",
+            "tuples": 1814
+          },
+          {
+            "activity": "Weigh",
+            "object_type": "Transport Document",
+            "tuples": 1989
+          }
+        ],
+        "expansion_layer": {
+          "chained": 24,
+          "drawn": 55
+        },
+        "orderings": 79,
+        "recorded_cells": {
+          "chained": 21,
+          "drawn": 53
+        }
+      },
+      "tuples": 22745
+    },
+    {
+      "added_in_flow_log": 3882,
+      "admitted": [
+        {
+          "activity": "Create Invoice Receipt",
+          "kept": true,
+          "object_type": "purchase_order",
+          "outside_lifetime": 0,
+          "tuples": 1941
+        },
+        {
+          "activity": "Perform Two-Way Match",
+          "kept": true,
+          "object_type": "purchase_order",
+          "outside_lifetime": 0,
+          "tuples": 1941
+        }
+      ],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 22,
+          "ocpn": 40
+        },
+        "recorded": {
+          "ocdfg": 34,
+          "ocpn": 54
+        },
+        "reduction": {
+          "ocdfg": 15,
+          "ocpn": 30
+        }
+      },
+      "file": "ocel2-p2p-updated.xml",
+      "kept": [
+        "Create Invoice Receipt / purchase_order",
+        "Perform Two-Way Match / purchase_order"
+      ],
+      "kept_tuples": 3882,
+      "limit_reached": false,
+      "log": "Procure-to-Pay",
+      "orderings": {
+        "beyond": 4,
+        "beyond_pairs": [
+          [
+            "Approve Purchase Order",
+            "Create Invoice Receipt"
+          ],
+          [
+            "Approve Purchase Order",
+            "Perform Two-Way Match"
+          ],
+          [
+            "Create Purchase Order",
+            "Create Invoice Receipt"
+          ],
+          [
+            "Create Purchase Order",
+            "Perform Two-Way Match"
+          ]
+        ],
+        "expanded": 19,
+        "expansion_layer": {
+          "chained": 1,
+          "drawn": 18
+        },
+        "lost": [],
+        "recorded": 15,
+        "reduction_layer_on_expanded": {
+          "chained": 1,
+          "drawn": 14
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 1,
+          "drawn": 14
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 4,
+        "cells": [
+          {
+            "activity": "Create Invoice Receipt",
+            "object_type": "purchase_order",
+            "tuples": 1941
+          },
+          {
+            "activity": "Perform Two-Way Match",
+            "object_type": "purchase_order",
+            "tuples": 1941
+          }
+        ],
+        "expansion_layer": {
+          "chained": 1,
+          "drawn": 18
+        },
+        "orderings": 19,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 15
+        }
+      },
+      "tuples": 3882
+    },
+    {
+      "added_in_flow_log": 0,
+      "admitted": [],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 10,
+          "ocpn": 30
+        },
+        "recorded": {
+          "ocdfg": 62,
+          "ocpn": 166
+        },
+        "reduction": {
+          "ocdfg": 10,
+          "ocpn": 30
+        }
+      },
+      "file": "socel2_hinge.xml",
+      "kept": [],
+      "kept_tuples": 0,
+      "limit_reached": false,
+      "log": "Hinge",
+      "orderings": {
+        "beyond": 0,
+        "beyond_pairs": [],
+        "expanded": 15,
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 15
+        },
+        "lost": [],
+        "recorded": 15,
+        "reduction_layer_on_expanded": {
+          "chained": 0,
+          "drawn": 15
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 0,
+          "drawn": 15
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 0,
+        "cells": [
+          {
+            "activity": "CheckMalePart",
+            "object_type": "FemalePart",
+            "tuples": 2907
+          }
+        ],
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 15
+        },
+        "orderings": 15,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 15
+        }
+      },
+      "tuples": 0
+    },
+    {
+      "added_in_flow_log": 0,
+      "admitted": [],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 22,
+          "ocpn": 48
+        },
+        "recorded": {
+          "ocdfg": 42,
+          "ocpn": 90
+        },
+        "reduction": {
+          "ocdfg": 22,
+          "ocpn": 48
+        }
+      },
+      "file": "01_o2c.xml",
+      "kept": [],
+      "kept_tuples": 0,
+      "limit_reached": false,
+      "log": "LRMS O2C",
+      "orderings": {
+        "beyond": 0,
+        "beyond_pairs": [],
+        "expanded": 84,
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 84
+        },
+        "lost": [],
+        "recorded": 84,
+        "reduction_layer_on_expanded": {
+          "chained": 0,
+          "drawn": 84
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 0,
+          "drawn": 84
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 0,
+        "cells": [],
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 84
+        },
+        "orderings": 84,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 84
+        }
+      },
+      "tuples": 0
+    },
+    {
+      "added_in_flow_log": 2474,
+      "admitted": [
+        {
+          "activity": "Receive Goods",
+          "kept": true,
+          "object_type": "Supplier",
+          "outside_lifetime": 0,
+          "tuples": 840
+        },
+        {
+          "activity": "Receive Invoice",
+          "kept": true,
+          "object_type": "Supplier",
+          "outside_lifetime": 0,
+          "tuples": 817
+        },
+        {
+          "activity": "Three-way Match - Mismatch Found",
+          "kept": true,
+          "object_type": "Supplier",
+          "outside_lifetime": 0,
+          "tuples": 68
+        },
+        {
+          "activity": "Three-way Match - Successful",
+          "kept": true,
+          "object_type": "Supplier",
+          "outside_lifetime": 0,
+          "tuples": 749
+        }
+      ],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 61,
+          "ocpn": 111
+        },
+        "recorded": {
+          "ocdfg": 60,
+          "ocpn": 79
+        },
+        "reduction": {
+          "ocdfg": 37,
+          "ocpn": 65
+        }
+      },
+      "file": "02_p2p.xml",
+      "kept": [
+        "Receive Goods / Supplier",
+        "Receive Invoice / Supplier",
+        "Three-way Match - Mismatch Found / Supplier",
+        "Three-way Match - Successful / Supplier"
+      ],
+      "kept_tuples": 2474,
+      "limit_reached": false,
+      "log": "LRMS P2P",
+      "orderings": {
+        "beyond": 0,
+        "beyond_pairs": [],
+        "expanded": 23,
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 23
+        },
+        "lost": [],
+        "recorded": 23,
+        "reduction_layer_on_expanded": {
+          "chained": 0,
+          "drawn": 23
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 0,
+          "drawn": 23
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 0,
+        "cells": [
+          {
+            "activity": "Receive Goods",
+            "object_type": "Supplier",
+            "tuples": 840
+          },
+          {
+            "activity": "Receive Invoice",
+            "object_type": "Supplier",
+            "tuples": 817
+          },
+          {
+            "activity": "Three-way Match - Mismatch Found",
+            "object_type": "Supplier",
+            "tuples": 68
+          },
+          {
+            "activity": "Three-way Match - Successful",
+            "object_type": "Supplier",
+            "tuples": 749
+          }
+        ],
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 23
+        },
+        "orderings": 23,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 23
+        }
+      },
+      "tuples": 2474
+    },
+    {
+      "added_in_flow_log": 6100,
+      "admitted": [
+        {
+          "activity": "Approve Job Requisition",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 0,
+          "tuples": 100
+        },
+        {
+          "activity": "Complete Assessment",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 0,
+          "tuples": 368
+        },
+        {
+          "activity": "Conduct Initial Interview",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 23,
+          "tuples": 1811
+        },
+        {
+          "activity": "Post Job Opening",
+          "kept": true,
+          "object_type": "HiringManager",
+          "outside_lifetime": 0,
+          "tuples": 100
+        },
+        {
+          "activity": "Schedule Initial Interview",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 23,
+          "tuples": 1811
+        },
+        {
+          "activity": "Screen Resume",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 51,
+          "tuples": 3000
+        },
+        {
+          "activity": "Send Assessment",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 0,
+          "tuples": 368
+        },
+        {
+          "activity": "Send Rejection Letter",
+          "kept": false,
+          "object_type": "HiringManager",
+          "outside_lifetime": 68,
+          "tuples": 2877
+        },
+        {
+          "activity": "Submit Application",
+          "kept": true,
+          "object_type": "HiringManager",
+          "outside_lifetime": 51,
+          "tuples": 3000
+        },
+        {
+          "activity": "Submit Application",
+          "kept": true,
+          "object_type": "Recruiter",
+          "outside_lifetime": 0,
+          "tuples": 3000
+        }
+      ],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 32,
+          "ocpn": 76
+        },
+        "recorded": {
+          "ocdfg": 46,
+          "ocpn": 108
+        },
+        "reduction": {
+          "ocdfg": 34,
+          "ocpn": 80
+        }
+      },
+      "file": "03_hiring.xml",
+      "kept": [
+        "Post Job Opening / HiringManager",
+        "Submit Application / HiringManager",
+        "Submit Application / Recruiter"
+      ],
+      "kept_tuples": 6100,
+      "limit_reached": false,
+      "log": "LRMS Hiring",
+      "orderings": {
+        "beyond": 21,
+        "beyond_pairs": [
+          [
+            "Approve Job Requisition",
+            "Complete Assessment"
+          ],
+          [
+            "Approve Job Requisition",
+            "Conduct Initial Interview"
+          ],
+          [
+            "Approve Job Requisition",
+            "Evaluate Interview"
+          ],
+          [
+            "Approve Job Requisition",
+            "Prepare Offer Letter"
+          ],
+          [
+            "Approve Job Requisition",
+            "Review Assessment"
+          ],
+          [
+            "Approve Job Requisition",
+            "Schedule Initial Interview"
+          ],
+          [
+            "Approve Job Requisition",
+            "Screen Resume"
+          ],
+          [
+            "Approve Job Requisition",
+            "Send Assessment"
+          ],
+          [
+            "Approve Job Requisition",
+            "Send Rejection Letter"
+          ],
+          [
+            "Create Job Requisition",
+            "Complete Assessment"
+          ],
+          [
+            "Create Job Requisition",
+            "Conduct Initial Interview"
+          ],
+          [
+            "Create Job Requisition",
+            "Schedule Initial Interview"
+          ],
+          [
+            "Create Job Requisition",
+            "Screen Resume"
+          ],
+          [
+            "Create Job Requisition",
+            "Send Assessment"
+          ],
+          [
+            "Create Job Requisition",
+            "Send Rejection Letter"
+          ],
+          [
+            "Post Job Opening",
+            "Complete Assessment"
+          ],
+          [
+            "Post Job Opening",
+            "Evaluate Interview"
+          ],
+          [
+            "Post Job Opening",
+            "Prepare Offer Letter"
+          ],
+          [
+            "Post Job Opening",
+            "Review Assessment"
+          ],
+          [
+            "Post Job Opening",
+            "Send Assessment"
+          ],
+          [
+            "Post Job Opening",
+            "Send Rejection Letter"
+          ]
+        ],
+        "expanded": 230,
+        "expansion_layer": {
+          "chained": 29,
+          "drawn": 201
+        },
+        "lost": [],
+        "recorded": 209,
+        "reduction_layer_on_expanded": {
+          "chained": 4,
+          "drawn": 205
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 4,
+          "drawn": 205
+        }
+      },
+      "outside_lifetime": 216,
+      "saturated": {
+        "beyond": 54,
+        "cells": [
+          {
+            "activity": "Approve Job Requisition",
+            "object_type": "HiringManager",
+            "tuples": 100
+          },
+          {
+            "activity": "Attend Orientation Training",
+            "object_type": "HiringManager",
+            "tuples": 91
+          },
+          {
+            "activity": "Attend Orientation Training",
+            "object_type": "JobRequisition",
+            "tuples": 91
+          },
+          {
+            "activity": "Attend Orientation Training",
+            "object_type": "Recruiter",
+            "tuples": 91
+          },
+          {
+            "activity": "Candidate Accept Offer",
+            "object_type": "HiringManager",
+            "tuples": 91
+          },
+          {
+            "activity": "Candidate Accept Offer",
+            "object_type": "JobRequisition",
+            "tuples": 91
+          },
+          {
+            "activity": "Candidate Accept Offer",
+            "object_type": "Recruiter",
+            "tuples": 91
+          },
+          {
+            "activity": "Candidate Reject Offer",
+            "object_type": "HiringManager",
+            "tuples": 32
+          },
+          {
+            "activity": "Candidate Reject Offer",
+            "object_type": "JobRequisition",
+            "tuples": 32
+          },
+          {
+            "activity": "Candidate Reject Offer",
+            "object_type": "Recruiter",
+            "tuples": 32
+          },
+          {
+            "activity": "Complete Assessment",
+            "object_type": "HiringManager",
+            "tuples": 368
+          },
+          {
+            "activity": "Complete Assessment",
+            "object_type": "JobRequisition",
+            "tuples": 911
+          },
+          {
+            "activity": "Complete Assessment",
+            "object_type": "Recruiter",
+            "tuples": 911
+          },
+          {
+            "activity": "Complete Background Check",
+            "object_type": "HiringManager",
+            "tuples": 234
+          },
+          {
+            "activity": "Complete Background Check",
+            "object_type": "JobRequisition",
+            "tuples": 234
+          },
+          {
+            "activity": "Complete Background Check",
+            "object_type": "Recruiter",
+            "tuples": 234
+          },
+          {
+            "activity": "Complete HR Paperwork",
+            "object_type": "HiringManager",
+            "tuples": 91
+          },
+          {
+            "activity": "Complete HR Paperwork",
+            "object_type": "JobRequisition",
+            "tuples": 91
+          },
+          {
+            "activity": "Complete HR Paperwork",
+            "object_type": "Recruiter",
+            "tuples": 91
+          },
+          {
+            "activity": "Complete Onboarding",
+            "object_type": "HiringManager",
+            "tuples": 91
+          },
+          {
+            "activity": "Complete Onboarding",
+            "object_type": "JobRequisition",
+            "tuples": 91
+          },
+          {
+            "activity": "Complete Onboarding",
+            "object_type": "Recruiter",
+            "tuples": 91
+          },
+          {
+            "activity": "Conduct Initial Interview",
+            "object_type": "HiringManager",
+            "tuples": 1811
+          },
+          {
+            "activity": "Conduct Initial Interview",
+            "object_type": "JobRequisition",
+            "tuples": 1811
+          },
+          {
+            "activity": "Conduct Panel Interview",
+            "object_type": "HiringManager",
+            "tuples": 462
+          },
+          {
+            "activity": "Conduct Panel Interview",
+            "object_type": "JobRequisition",
+            "tuples": 462
+          },
+          {
+            "activity": "Conduct Panel Interview",
+            "object_type": "Recruiter",
+            "tuples": 462
+          },
+          {
+            "activity": "Evaluate Interview",
+            "object_type": "JobRequisition",
+            "tuples": 462
+          },
+          {
+            "activity": "Evaluate Interview",
+            "object_type": "Recruiter",
+            "tuples": 462
+          },
+          {
+            "activity": "Initiate Background Check",
+            "object_type": "HiringManager",
+            "tuples": 234
+          },
+          {
+            "activity": "Initiate Background Check",
+            "object_type": "JobRequisition",
+            "tuples": 234
+          },
+          {
+            "activity": "Initiate Background Check",
+            "object_type": "Recruiter",
+            "tuples": 234
+          },
+          {
+            "activity": "Post Job Opening",
+            "object_type": "HiringManager",
+            "tuples": 100
+          },
+          {
+            "activity": "Prepare Offer Letter",
+            "object_type": "JobRequisition",
+            "tuples": 123
+          },
+          {
+            "activity": "Prepare Offer Letter",
+            "object_type": "Recruiter",
+            "tuples": 123
+          },
+          {
+            "activity": "Review Assessment",
+            "object_type": "JobRequisition",
+            "tuples": 911
+          },
+          {
+            "activity": "Review Assessment",
+            "object_type": "Recruiter",
+            "tuples": 911
+          },
+          {
+            "activity": "Schedule Initial Interview",
+            "object_type": "HiringManager",
+            "tuples": 1811
+          },
+          {
+            "activity": "Schedule Initial Interview",
+            "object_type": "JobRequisition",
+            "tuples": 1811
+          },
+          {
+            "activity": "Schedule Panel Interview",
+            "object_type": "HiringManager",
+            "tuples": 462
+          },
+          {
+            "activity": "Schedule Panel Interview",
+            "object_type": "JobRequisition",
+            "tuples": 462
+          },
+          {
+            "activity": "Schedule Panel Interview",
+            "object_type": "Recruiter",
+            "tuples": 462
+          },
+          {
+            "activity": "Screen Resume",
+            "object_type": "HiringManager",
+            "tuples": 3000
+          },
+          {
+            "activity": "Screen Resume",
+            "object_type": "JobRequisition",
+            "tuples": 3000
+          },
+          {
+            "activity": "Send Assessment",
+            "object_type": "HiringManager",
+            "tuples": 368
+          },
+          {
+            "activity": "Send Assessment",
+            "object_type": "JobRequisition",
+            "tuples": 911
+          },
+          {
+            "activity": "Send Assessment",
+            "object_type": "Recruiter",
+            "tuples": 911
+          },
+          {
+            "activity": "Send Offer Letter",
+            "object_type": "HiringManager",
+            "tuples": 123
+          },
+          {
+            "activity": "Send Offer Letter",
+            "object_type": "JobRequisition",
+            "tuples": 123
+          },
+          {
+            "activity": "Send Offer Letter",
+            "object_type": "Recruiter",
+            "tuples": 123
+          },
+          {
+            "activity": "Send Rejection Letter",
+            "object_type": "HiringManager",
+            "tuples": 2877
+          },
+          {
+            "activity": "Send Rejection Letter",
+            "object_type": "JobRequisition",
+            "tuples": 2877
+          },
+          {
+            "activity": "Send Rejection Letter",
+            "object_type": "Recruiter",
+            "tuples": 2877
+          },
+          {
+            "activity": "Start Onboarding",
+            "object_type": "HiringManager",
+            "tuples": 91
+          },
+          {
+            "activity": "Start Onboarding",
+            "object_type": "JobRequisition",
+            "tuples": 91
+          },
+          {
+            "activity": "Start Onboarding",
+            "object_type": "Recruiter",
+            "tuples": 91
+          },
+          {
+            "activity": "Submit Application",
+            "object_type": "HiringManager",
+            "tuples": 3000
+          },
+          {
+            "activity": "Submit Application",
+            "object_type": "Recruiter",
+            "tuples": 3000
+          }
+        ],
+        "expansion_layer": {
+          "chained": 62,
+          "drawn": 201
+        },
+        "orderings": 263,
+        "recorded_cells": {
+          "chained": 54,
+          "drawn": 209
+        }
+      },
+      "tuples": 16435
+    },
+    {
+      "added_in_flow_log": 0,
+      "admitted": [],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 8,
+          "ocpn": 20
+        },
+        "recorded": {
+          "ocdfg": 19,
+          "ocpn": 54
+        },
+        "reduction": {
+          "ocdfg": 8,
+          "ocpn": 20
+        }
+      },
+      "file": "04_hospital.xml",
+      "kept": [],
+      "kept_tuples": 0,
+      "limit_reached": false,
+      "log": "LRMS Hospital",
+      "orderings": {
+        "beyond": 0,
+        "beyond_pairs": [],
+        "expanded": 36,
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 36
+        },
+        "lost": [],
+        "recorded": 36,
+        "reduction_layer_on_expanded": {
+          "chained": 0,
+          "drawn": 36
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 0,
+          "drawn": 36
+        }
+      },
+      "outside_lifetime": 0,
+      "saturated": {
+        "beyond": 0,
+        "cells": [],
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 36
+        },
+        "orderings": 36,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 36
+        }
+      },
+      "tuples": 0
+    },
+    {
+      "added_in_flow_log": 193849,
+      "admitted": [
+        {
+          "activity": "O_Accepted",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 0,
+          "tuples": 17228
+        },
+        {
+          "activity": "O_Cancelled",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 769,
+          "tuples": 20898
+        },
+        {
+          "activity": "O_Create Offer",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 43,
+          "tuples": 42995
+        },
+        {
+          "activity": "O_Created",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 43,
+          "tuples": 42995
+        },
+        {
+          "activity": "O_Refused",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 214,
+          "tuples": 4695
+        },
+        {
+          "activity": "O_Returned",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 2,
+          "tuples": 23305
+        },
+        {
+          "activity": "O_Sent (mail and online)",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 30,
+          "tuples": 39707
+        },
+        {
+          "activity": "O_Sent (online only)",
+          "kept": true,
+          "object_type": "Application",
+          "outside_lifetime": 13,
+          "tuples": 2026
+        }
+      ],
+      "arcs": {
+        "expansion": {
+          "ocdfg": 100,
+          "ocpn": 88
+        },
+        "recorded": {
+          "ocdfg": 218,
+          "ocpn": 104
+        },
+        "reduction": {
+          "ocdfg": 35,
+          "ocpn": 50
+        }
+      },
+      "file": "bpic2017-no-W.xml.gz",
+      "kept": [
+        "O_Accepted / Application",
+        "O_Cancelled / Application",
+        "O_Create Offer / Application",
+        "O_Created / Application",
+        "O_Refused / Application",
+        "O_Returned / Application",
+        "O_Sent (mail and online) / Application",
+        "O_Sent (online only) / Application"
+      ],
+      "kept_tuples": 193849,
+      "limit_reached": false,
+      "log": "BPIC2017",
+      "orderings": {
+        "beyond": 57,
+        "beyond_pairs": [
+          [
+            "A_Accepted",
+            "O_Accepted"
+          ],
+          [
+            "A_Accepted",
+            "O_Cancelled"
+          ],
+          [
+            "A_Accepted",
+            "O_Create Offer"
+          ],
+          [
+            "A_Accepted",
+            "O_Created"
+          ],
+          [
+            "A_Accepted",
+            "O_Refused"
+          ],
+          [
+            "A_Accepted",
+            "O_Returned"
+          ],
+          [
+            "A_Accepted",
+            "O_Sent (mail and online)"
+          ],
+          [
+            "A_Accepted",
+            "O_Sent (online only)"
+          ],
+          [
+            "A_Complete",
+            "O_Accepted"
+          ],
+          [
+            "A_Complete",
+            "O_Refused"
+          ],
+          [
+            "A_Complete",
+            "O_Returned"
+          ],
+          [
+            "A_Concept",
+            "O_Accepted"
+          ],
+          [
+            "A_Concept",
+            "O_Cancelled"
+          ],
+          [
+            "A_Concept",
+            "O_Create Offer"
+          ],
+          [
+            "A_Concept",
+            "O_Created"
+          ],
+          [
+            "A_Concept",
+            "O_Refused"
+          ],
+          [
+            "A_Concept",
+            "O_Returned"
+          ],
+          [
+            "A_Concept",
+            "O_Sent (mail and online)"
+          ],
+          [
+            "A_Concept",
+            "O_Sent (online only)"
+          ],
+          [
+            "A_Create Application",
+            "O_Accepted"
+          ],
+          [
+            "A_Create Application",
+            "O_Cancelled"
+          ],
+          [
+            "A_Create Application",
+            "O_Create Offer"
+          ],
+          [
+            "A_Create Application",
+            "O_Created"
+          ],
+          [
+            "A_Create Application",
+            "O_Refused"
+          ],
+          [
+            "A_Create Application",
+            "O_Returned"
+          ],
+          [
+            "A_Create Application",
+            "O_Sent (mail and online)"
+          ],
+          [
+            "A_Create Application",
+            "O_Sent (online only)"
+          ],
+          [
+            "A_Incomplete",
+            "O_Accepted"
+          ],
+          [
+            "A_Incomplete",
+            "O_Refused"
+          ],
+          [
+            "A_Submitted",
+            "O_Accepted"
+          ],
+          [
+            "A_Submitted",
+            "O_Cancelled"
+          ],
+          [
+            "A_Submitted",
+            "O_Create Offer"
+          ],
+          [
+            "A_Submitted",
+            "O_Created"
+          ],
+          [
+            "A_Submitted",
+            "O_Refused"
+          ],
+          [
+            "A_Submitted",
+            "O_Returned"
+          ],
+          [
+            "A_Submitted",
+            "O_Sent (mail and online)"
+          ],
+          [
+            "A_Submitted",
+            "O_Sent (online only)"
+          ],
+          [
+            "A_Validating",
+            "O_Accepted"
+          ],
+          [
+            "A_Validating",
+            "O_Refused"
+          ],
+          [
+            "O_Accepted",
+            "A_Pending"
+          ],
+          [
+            "O_Cancelled",
+            "A_Denied"
+          ],
+          [
+            "O_Cancelled",
+            "O_Refused"
+          ],
+          [
+            "O_Create Offer",
+            "A_Cancelled"
+          ],
+          [
+            "O_Create Offer",
+            "A_Denied"
+          ],
+          [
+            "O_Create Offer",
+            "A_Pending"
+          ],
+          [
+            "O_Created",
+            "A_Cancelled"
+          ],
+          [
+            "O_Created",
+            "A_Denied"
+          ],
+          [
+            "O_Created",
+            "A_Pending"
+          ],
+          [
+            "O_Returned",
+            "A_Cancelled"
+          ],
+          [
+            "O_Returned",
+            "A_Denied"
+          ],
+          [
+            "O_Returned",
+            "A_Pending"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "A_Cancelled"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "A_Denied"
+          ],
+          [
+            "O_Sent (mail and online)",
+            "A_Pending"
+          ],
+          [
+            "O_Sent (online only)",
+            "A_Cancelled"
+          ],
+          [
+            "O_Sent (online only)",
+            "A_Denied"
+          ],
+          [
+            "O_Sent (online only)",
+            "A_Pending"
+          ]
+        ],
+        "expanded": 122,
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 122
+        },
+        "lost": [],
+        "recorded": 65,
+        "reduction_layer_on_expanded": {
+          "chained": 0,
+          "drawn": 65
+        },
+        "reduction_layer_on_recorded": {
+          "chained": 0,
+          "drawn": 65
+        }
+      },
+      "outside_lifetime": 1114,
+      "saturated": {
+        "beyond": 57,
+        "cells": [
+          {
+            "activity": "O_Accepted",
+            "object_type": "Application",
+            "tuples": 17228
+          },
+          {
+            "activity": "O_Cancelled",
+            "object_type": "Application",
+            "tuples": 20898
+          },
+          {
+            "activity": "O_Create Offer",
+            "object_type": "Application",
+            "tuples": 42995
+          },
+          {
+            "activity": "O_Created",
+            "object_type": "Application",
+            "tuples": 42995
+          },
+          {
+            "activity": "O_Refused",
+            "object_type": "Application",
+            "tuples": 4695
+          },
+          {
+            "activity": "O_Returned",
+            "object_type": "Application",
+            "tuples": 23305
+          },
+          {
+            "activity": "O_Sent (mail and online)",
+            "object_type": "Application",
+            "tuples": 39707
+          },
+          {
+            "activity": "O_Sent (online only)",
+            "object_type": "Application",
+            "tuples": 2026
+          }
+        ],
+        "expansion_layer": {
+          "chained": 0,
+          "drawn": 122
+        },
+        "orderings": 122,
+        "recorded_cells": {
+          "chained": 0,
+          "drawn": 65
+        }
+      },
+      "tuples": 193849
+    }
+  ],
+  "reflow_options": "reflow_eval::expansion_options(): expand, default max_work (ordering abstraction)"
+}

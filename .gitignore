@@ -1,0 +1,4 @@
+/target/
+/logs/*
+!/logs/bpic2017-no-W.xml.gz
+/results/*.partial.json
